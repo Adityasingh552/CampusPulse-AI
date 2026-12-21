@@ -1,0 +1,238 @@
+[
+  {
+    "id": "menu-01",
+    "name": "Rajma Chawal Bowl",
+    "cuisine": "North Indian",
+    "price": 95,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.5,
+    "popularity": 0.92,
+    "prep_time": 10,
+    "is_demo": true
+  },
+  {
+    "id": "menu-02",
+    "name": "Paneer Butter Masala Thali",
+    "cuisine": "North Indian",
+    "price": 180,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.6,
+    "popularity": 0.94,
+    "prep_time": 15,
+    "is_demo": true
+  },
+  {
+    "id": "menu-03",
+    "name": "Aloo Paratha with Curd & Pickle",
+    "cuisine": "North Indian",
+    "price": 85,
+    "dietary": "veg",
+    "time_slots": [
+      "Breakfast",
+      "Lunch",
+      "Late Night"
+    ],
+    "rating": 4.4,
+    "popularity": 0.88,
+    "prep_time": 12,
+    "is_demo": true
+  },
+  {
+    "id": "menu-04",
+    "name": "Masala Dosa with Sambar",
+    "cuisine": "South Indian",
+    "price": 75,
+    "dietary": "veg",
+    "time_slots": [
+      "Breakfast",
+      "Evening",
+      "Dinner"
+    ],
+    "rating": 4.7,
+    "popularity": 0.95,
+    "prep_time": 10,
+    "is_demo": true
+  },
+  {
+    "id": "menu-05",
+    "name": "Idli Vada Combo",
+    "cuisine": "South Indian",
+    "price": 60,
+    "dietary": "veg",
+    "time_slots": [
+      "Breakfast",
+      "Evening"
+    ],
+    "rating": 4.3,
+    "popularity": 0.84,
+    "prep_time": 8,
+    "is_demo": true
+  },
+  {
+    "id": "menu-06",
+    "name": "Egg Kothu Parotta",
+    "cuisine": "South Indian",
+    "price": 130,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.5,
+    "popularity": 0.87,
+    "prep_time": 14,
+    "is_demo": true
+  },
+  {
+    "id": "menu-07",
+    "name": "Veg Hakka Noodles",
+    "cuisine": "Chinese",
+    "price": 110,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.3,
+    "popularity": 0.89,
+    "prep_time": 12,
+    "is_demo": true
+  },
+  {
+    "id": "menu-08",
+    "name": "Chicken Manchurian Fried Rice",
+    "cuisine": "Chinese",
+    "price": 165,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.6,
+    "popularity": 0.93,
+    "prep_time": 16,
+    "is_demo": true
+  },
+  {
+    "id": "menu-09",
+    "name": "Chilli Paneer Dry Bowl",
+    "cuisine": "Chinese",
+    "price": 145,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.4,
+    "popularity": 0.85,
+    "prep_time": 14,
+    "is_demo": true
+  },
+  {
+    "id": "menu-10",
+    "name": "Chicken Dum Biryani",
+    "cuisine": "Mughlai",
+    "price": 210,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.8,
+    "popularity": 0.98,
+    "prep_time": 18,
+    "is_demo": true
+  },
+  {
+    "id": "menu-11",
+    "name": "Veg Shahi Biryani",
+    "cuisine": "Mughlai",
+    "price": 160,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.2,
+    "popularity": 0.78,
+    "prep_time": 15,
+    "is_demo": true
+  },
+  {
+    "id": "menu-12",
+    "name": "Chicken Seekh Roll",
+    "cuisine": "Mughlai",
+    "price": 140,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.5,
+    "popularity": 0.9,
+    "prep_time": 12,
+    "is_demo": true
+  },
+  {
+    "id": "menu-13",
+    "name": "Cheese Masala Maggi",
+    "cuisine": "Fast Food",
+    "price": 65,
+    "dietary": "veg",
+    "time_slots": [
+      "Breakfast",
+      "Evening",
+      "Late Night"
+    ],
+    "rating": 4.6,
+    "popularity": 0.96,
+    "prep_time": 8,
+    "is_demo": true
+  },
+  {
+    "id": "menu-14",
+    "name": "Crispy Veg Burger & Fries",
+    "cuisine": "Fast Food",
+    "price": 125,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Late Night"
+    ],
+    "rating": 4.2,
+    "popularity": 0.82,
+    "prep_time": 11,
+    "is_demo": true
+  },
+  {
+    "id": "menu-15",
+    "name": "Spicy Chicken Shawarma Wrap",
+    "cuisine": "Fast Food",
+    "price": 135,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.7,
+    "popularity": 0.91,
+    "prep_time": 10,
+    "is_demo": true
+  }
+]

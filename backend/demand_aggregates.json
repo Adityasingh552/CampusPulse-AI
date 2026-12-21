@@ -1,0 +1,2452 @@
+[
+  {
+    "date": "2026-12-07",
+    "time_slot": "Breakfast",
+    "cuisine": "North Indian",
+    "demand_count": 6,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Breakfast",
+    "cuisine": "South Indian",
+    "demand_count": 8,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Breakfast",
+    "cuisine": "Chinese",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Breakfast",
+    "cuisine": "Mughlai",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Breakfast",
+    "cuisine": "Fast Food",
+    "demand_count": 7,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Lunch",
+    "cuisine": "North Indian",
+    "demand_count": 28,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Lunch",
+    "cuisine": "South Indian",
+    "demand_count": 20,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Lunch",
+    "cuisine": "Chinese",
+    "demand_count": 20,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Lunch",
+    "cuisine": "Mughlai",
+    "demand_count": 24,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Lunch",
+    "cuisine": "Fast Food",
+    "demand_count": 14,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Evening",
+    "cuisine": "North Indian",
+    "demand_count": 7,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Evening",
+    "cuisine": "South Indian",
+    "demand_count": 11,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Evening",
+    "cuisine": "Chinese",
+    "demand_count": 11,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Evening",
+    "cuisine": "Mughlai",
+    "demand_count": 8,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Evening",
+    "cuisine": "Fast Food",
+    "demand_count": 15,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Dinner",
+    "cuisine": "North Indian",
+    "demand_count": 29,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Dinner",
+    "cuisine": "South Indian",
+    "demand_count": 17,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Dinner",
+    "cuisine": "Chinese",
+    "demand_count": 25,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Dinner",
+    "cuisine": "Mughlai",
+    "demand_count": 32,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Dinner",
+    "cuisine": "Fast Food",
+    "demand_count": 17,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Late Night",
+    "cuisine": "North Indian",
+    "demand_count": 11,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Late Night",
+    "cuisine": "South Indian",
+    "demand_count": 9,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Late Night",
+    "cuisine": "Chinese",
+    "demand_count": 19,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Late Night",
+    "cuisine": "Mughlai",
+    "demand_count": 16,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-07",
+    "time_slot": "Late Night",
+    "cuisine": "Fast Food",
+    "demand_count": 28,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Breakfast",
+    "cuisine": "North Indian",
+    "demand_count": 5,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Breakfast",
+    "cuisine": "South Indian",
+    "demand_count": 8,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Breakfast",
+    "cuisine": "Chinese",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Breakfast",
+    "cuisine": "Mughlai",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Breakfast",
+    "cuisine": "Fast Food",
+    "demand_count": 6,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Lunch",
+    "cuisine": "North Indian",
+    "demand_count": 30,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Lunch",
+    "cuisine": "South Indian",
+    "demand_count": 20,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Lunch",
+    "cuisine": "Chinese",
+    "demand_count": 23,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Lunch",
+    "cuisine": "Mughlai",
+    "demand_count": 28,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Lunch",
+    "cuisine": "Fast Food",
+    "demand_count": 16,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Evening",
+    "cuisine": "North Indian",
+    "demand_count": 8,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Evening",
+    "cuisine": "South Indian",
+    "demand_count": 12,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Evening",
+    "cuisine": "Chinese",
+    "demand_count": 13,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Evening",
+    "cuisine": "Mughlai",
+    "demand_count": 10,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Evening",
+    "cuisine": "Fast Food",
+    "demand_count": 15,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Dinner",
+    "cuisine": "North Indian",
+    "demand_count": 31,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Dinner",
+    "cuisine": "South Indian",
+    "demand_count": 16,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Dinner",
+    "cuisine": "Chinese",
+    "demand_count": 23,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Dinner",
+    "cuisine": "Mughlai",
+    "demand_count": 28,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Dinner",
+    "cuisine": "Fast Food",
+    "demand_count": 18,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Late Night",
+    "cuisine": "North Indian",
+    "demand_count": 10,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Late Night",
+    "cuisine": "South Indian",
+    "demand_count": 8,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Late Night",
+    "cuisine": "Chinese",
+    "demand_count": 19,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Late Night",
+    "cuisine": "Mughlai",
+    "demand_count": 19,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-08",
+    "time_slot": "Late Night",
+    "cuisine": "Fast Food",
+    "demand_count": 24,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Breakfast",
+    "cuisine": "North Indian",
+    "demand_count": 6,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Breakfast",
+    "cuisine": "South Indian",
+    "demand_count": 8,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Breakfast",
+    "cuisine": "Chinese",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Breakfast",
+    "cuisine": "Mughlai",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Breakfast",
+    "cuisine": "Fast Food",
+    "demand_count": 7,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Lunch",
+    "cuisine": "North Indian",
+    "demand_count": 29,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Lunch",
+    "cuisine": "South Indian",
+    "demand_count": 17,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Lunch",
+    "cuisine": "Chinese",
+    "demand_count": 24,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Lunch",
+    "cuisine": "Mughlai",
+    "demand_count": 23,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Lunch",
+    "cuisine": "Fast Food",
+    "demand_count": 16,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Evening",
+    "cuisine": "North Indian",
+    "demand_count": 9,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Evening",
+    "cuisine": "South Indian",
+    "demand_count": 12,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Evening",
+    "cuisine": "Chinese",
+    "demand_count": 13,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Evening",
+    "cuisine": "Mughlai",
+    "demand_count": 10,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Evening",
+    "cuisine": "Fast Food",
+    "demand_count": 17,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Dinner",
+    "cuisine": "North Indian",
+    "demand_count": 32,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Dinner",
+    "cuisine": "South Indian",
+    "demand_count": 17,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Dinner",
+    "cuisine": "Chinese",
+    "demand_count": 22,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Dinner",
+    "cuisine": "Mughlai",
+    "demand_count": 29,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Dinner",
+    "cuisine": "Fast Food",
+    "demand_count": 19,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Late Night",
+    "cuisine": "North Indian",
+    "demand_count": 10,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Late Night",
+    "cuisine": "South Indian",
+    "demand_count": 10,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Late Night",
+    "cuisine": "Chinese",
+    "demand_count": 23,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Late Night",
+    "cuisine": "Mughlai",
+    "demand_count": 18,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-09",
+    "time_slot": "Late Night",
+    "cuisine": "Fast Food",
+    "demand_count": 26,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Breakfast",
+    "cuisine": "North Indian",
+    "demand_count": 6,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Breakfast",
+    "cuisine": "South Indian",
+    "demand_count": 10,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Breakfast",
+    "cuisine": "Chinese",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Breakfast",
+    "cuisine": "Mughlai",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Breakfast",
+    "cuisine": "Fast Food",
+    "demand_count": 6,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Lunch",
+    "cuisine": "North Indian",
+    "demand_count": 29,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Lunch",
+    "cuisine": "South Indian",
+    "demand_count": 18,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Lunch",
+    "cuisine": "Chinese",
+    "demand_count": 24,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Lunch",
+    "cuisine": "Mughlai",
+    "demand_count": 28,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Lunch",
+    "cuisine": "Fast Food",
+    "demand_count": 17,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Evening",
+    "cuisine": "North Indian",
+    "demand_count": 7,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Evening",
+    "cuisine": "South Indian",
+    "demand_count": 13,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Evening",
+    "cuisine": "Chinese",
+    "demand_count": 13,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Evening",
+    "cuisine": "Mughlai",
+    "demand_count": 8,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Evening",
+    "cuisine": "Fast Food",
+    "demand_count": 13,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Dinner",
+    "cuisine": "North Indian",
+    "demand_count": 27,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Dinner",
+    "cuisine": "South Indian",
+    "demand_count": 19,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Dinner",
+    "cuisine": "Chinese",
+    "demand_count": 27,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Dinner",
+    "cuisine": "Mughlai",
+    "demand_count": 30,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Dinner",
+    "cuisine": "Fast Food",
+    "demand_count": 18,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Late Night",
+    "cuisine": "North Indian",
+    "demand_count": 10,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Late Night",
+    "cuisine": "South Indian",
+    "demand_count": 10,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Late Night",
+    "cuisine": "Chinese",
+    "demand_count": 21,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Late Night",
+    "cuisine": "Mughlai",
+    "demand_count": 22,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-10",
+    "time_slot": "Late Night",
+    "cuisine": "Fast Food",
+    "demand_count": 28,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Breakfast",
+    "cuisine": "North Indian",
+    "demand_count": 4,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Breakfast",
+    "cuisine": "South Indian",
+    "demand_count": 8,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Breakfast",
+    "cuisine": "Chinese",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Breakfast",
+    "cuisine": "Mughlai",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Breakfast",
+    "cuisine": "Fast Food",
+    "demand_count": 5,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Lunch",
+    "cuisine": "North Indian",
+    "demand_count": 31,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Lunch",
+    "cuisine": "South Indian",
+    "demand_count": 18,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Lunch",
+    "cuisine": "Chinese",
+    "demand_count": 24,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Lunch",
+    "cuisine": "Mughlai",
+    "demand_count": 27,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Lunch",
+    "cuisine": "Fast Food",
+    "demand_count": 21,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Evening",
+    "cuisine": "North Indian",
+    "demand_count": 9,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Evening",
+    "cuisine": "South Indian",
+    "demand_count": 12,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Evening",
+    "cuisine": "Chinese",
+    "demand_count": 14,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Evening",
+    "cuisine": "Mughlai",
+    "demand_count": 9,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Evening",
+    "cuisine": "Fast Food",
+    "demand_count": 18,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Dinner",
+    "cuisine": "North Indian",
+    "demand_count": 41,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Dinner",
+    "cuisine": "South Indian",
+    "demand_count": 22,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Dinner",
+    "cuisine": "Chinese",
+    "demand_count": 33,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Dinner",
+    "cuisine": "Mughlai",
+    "demand_count": 39,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Dinner",
+    "cuisine": "Fast Food",
+    "demand_count": 23,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Late Night",
+    "cuisine": "North Indian",
+    "demand_count": 14,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Late Night",
+    "cuisine": "South Indian",
+    "demand_count": 11,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Late Night",
+    "cuisine": "Chinese",
+    "demand_count": 28,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Late Night",
+    "cuisine": "Mughlai",
+    "demand_count": 24,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-11",
+    "time_slot": "Late Night",
+    "cuisine": "Fast Food",
+    "demand_count": 27,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Breakfast",
+    "cuisine": "North Indian",
+    "demand_count": 4,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Breakfast",
+    "cuisine": "South Indian",
+    "demand_count": 6,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Breakfast",
+    "cuisine": "Chinese",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Breakfast",
+    "cuisine": "Mughlai",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Breakfast",
+    "cuisine": "Fast Food",
+    "demand_count": 6,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Lunch",
+    "cuisine": "North Indian",
+    "demand_count": 29,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Lunch",
+    "cuisine": "South Indian",
+    "demand_count": 18,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Lunch",
+    "cuisine": "Chinese",
+    "demand_count": 28,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Lunch",
+    "cuisine": "Mughlai",
+    "demand_count": 31,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Lunch",
+    "cuisine": "Fast Food",
+    "demand_count": 16,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Evening",
+    "cuisine": "North Indian",
+    "demand_count": 8,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Evening",
+    "cuisine": "South Indian",
+    "demand_count": 11,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Evening",
+    "cuisine": "Chinese",
+    "demand_count": 15,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Evening",
+    "cuisine": "Mughlai",
+    "demand_count": 11,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Evening",
+    "cuisine": "Fast Food",
+    "demand_count": 15,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Dinner",
+    "cuisine": "North Indian",
+    "demand_count": 37,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Dinner",
+    "cuisine": "South Indian",
+    "demand_count": 24,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Dinner",
+    "cuisine": "Chinese",
+    "demand_count": 30,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Dinner",
+    "cuisine": "Mughlai",
+    "demand_count": 43,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Dinner",
+    "cuisine": "Fast Food",
+    "demand_count": 26,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Late Night",
+    "cuisine": "North Indian",
+    "demand_count": 12,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Late Night",
+    "cuisine": "South Indian",
+    "demand_count": 12,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Late Night",
+    "cuisine": "Chinese",
+    "demand_count": 28,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Late Night",
+    "cuisine": "Mughlai",
+    "demand_count": 22,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-12",
+    "time_slot": "Late Night",
+    "cuisine": "Fast Food",
+    "demand_count": 31,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Breakfast",
+    "cuisine": "North Indian",
+    "demand_count": 5,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Breakfast",
+    "cuisine": "South Indian",
+    "demand_count": 8,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Breakfast",
+    "cuisine": "Chinese",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Breakfast",
+    "cuisine": "Mughlai",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Breakfast",
+    "cuisine": "Fast Food",
+    "demand_count": 5,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Lunch",
+    "cuisine": "North Indian",
+    "demand_count": 29,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Lunch",
+    "cuisine": "South Indian",
+    "demand_count": 20,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Lunch",
+    "cuisine": "Chinese",
+    "demand_count": 26,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Lunch",
+    "cuisine": "Mughlai",
+    "demand_count": 26,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Lunch",
+    "cuisine": "Fast Food",
+    "demand_count": 17,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Evening",
+    "cuisine": "North Indian",
+    "demand_count": 7,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Evening",
+    "cuisine": "South Indian",
+    "demand_count": 13,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Evening",
+    "cuisine": "Chinese",
+    "demand_count": 13,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Evening",
+    "cuisine": "Mughlai",
+    "demand_count": 11,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Evening",
+    "cuisine": "Fast Food",
+    "demand_count": 19,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Dinner",
+    "cuisine": "North Indian",
+    "demand_count": 33,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Dinner",
+    "cuisine": "South Indian",
+    "demand_count": 22,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Dinner",
+    "cuisine": "Chinese",
+    "demand_count": 34,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Dinner",
+    "cuisine": "Mughlai",
+    "demand_count": 36,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Dinner",
+    "cuisine": "Fast Food",
+    "demand_count": 24,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Late Night",
+    "cuisine": "North Indian",
+    "demand_count": 15,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Late Night",
+    "cuisine": "South Indian",
+    "demand_count": 12,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Late Night",
+    "cuisine": "Chinese",
+    "demand_count": 26,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Late Night",
+    "cuisine": "Mughlai",
+    "demand_count": 26,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-13",
+    "time_slot": "Late Night",
+    "cuisine": "Fast Food",
+    "demand_count": 35,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Breakfast",
+    "cuisine": "North Indian",
+    "demand_count": 6,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Breakfast",
+    "cuisine": "South Indian",
+    "demand_count": 9,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Breakfast",
+    "cuisine": "Chinese",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Breakfast",
+    "cuisine": "Mughlai",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Breakfast",
+    "cuisine": "Fast Food",
+    "demand_count": 7,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Lunch",
+    "cuisine": "North Indian",
+    "demand_count": 32,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Lunch",
+    "cuisine": "South Indian",
+    "demand_count": 21,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Lunch",
+    "cuisine": "Chinese",
+    "demand_count": 28,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Lunch",
+    "cuisine": "Mughlai",
+    "demand_count": 24,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Lunch",
+    "cuisine": "Fast Food",
+    "demand_count": 18,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Evening",
+    "cuisine": "North Indian",
+    "demand_count": 8,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Evening",
+    "cuisine": "South Indian",
+    "demand_count": 13,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Evening",
+    "cuisine": "Chinese",
+    "demand_count": 12,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Evening",
+    "cuisine": "Mughlai",
+    "demand_count": 9,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Evening",
+    "cuisine": "Fast Food",
+    "demand_count": 16,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Dinner",
+    "cuisine": "North Indian",
+    "demand_count": 31,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Dinner",
+    "cuisine": "South Indian",
+    "demand_count": 19,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Dinner",
+    "cuisine": "Chinese",
+    "demand_count": 25,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Dinner",
+    "cuisine": "Mughlai",
+    "demand_count": 37,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Dinner",
+    "cuisine": "Fast Food",
+    "demand_count": 22,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Late Night",
+    "cuisine": "North Indian",
+    "demand_count": 13,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Late Night",
+    "cuisine": "South Indian",
+    "demand_count": 10,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Late Night",
+    "cuisine": "Chinese",
+    "demand_count": 19,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Late Night",
+    "cuisine": "Mughlai",
+    "demand_count": 23,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-14",
+    "time_slot": "Late Night",
+    "cuisine": "Fast Food",
+    "demand_count": 30,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Breakfast",
+    "cuisine": "North Indian",
+    "demand_count": 7,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Breakfast",
+    "cuisine": "South Indian",
+    "demand_count": 11,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Breakfast",
+    "cuisine": "Chinese",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Breakfast",
+    "cuisine": "Mughlai",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Breakfast",
+    "cuisine": "Fast Food",
+    "demand_count": 7,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Lunch",
+    "cuisine": "North Indian",
+    "demand_count": 28,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Lunch",
+    "cuisine": "South Indian",
+    "demand_count": 20,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Lunch",
+    "cuisine": "Chinese",
+    "demand_count": 22,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Lunch",
+    "cuisine": "Mughlai",
+    "demand_count": 26,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Lunch",
+    "cuisine": "Fast Food",
+    "demand_count": 21,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Evening",
+    "cuisine": "North Indian",
+    "demand_count": 8,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Evening",
+    "cuisine": "South Indian",
+    "demand_count": 13,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Evening",
+    "cuisine": "Chinese",
+    "demand_count": 13,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Evening",
+    "cuisine": "Mughlai",
+    "demand_count": 10,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Evening",
+    "cuisine": "Fast Food",
+    "demand_count": 19,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Dinner",
+    "cuisine": "North Indian",
+    "demand_count": 36,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Dinner",
+    "cuisine": "South Indian",
+    "demand_count": 20,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Dinner",
+    "cuisine": "Chinese",
+    "demand_count": 29,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Dinner",
+    "cuisine": "Mughlai",
+    "demand_count": 30,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Dinner",
+    "cuisine": "Fast Food",
+    "demand_count": 21,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Late Night",
+    "cuisine": "North Indian",
+    "demand_count": 13,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Late Night",
+    "cuisine": "South Indian",
+    "demand_count": 10,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Late Night",
+    "cuisine": "Chinese",
+    "demand_count": 22,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Late Night",
+    "cuisine": "Mughlai",
+    "demand_count": 22,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-15",
+    "time_slot": "Late Night",
+    "cuisine": "Fast Food",
+    "demand_count": 24,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Breakfast",
+    "cuisine": "North Indian",
+    "demand_count": 6,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Breakfast",
+    "cuisine": "South Indian",
+    "demand_count": 10,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Breakfast",
+    "cuisine": "Chinese",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Breakfast",
+    "cuisine": "Mughlai",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Breakfast",
+    "cuisine": "Fast Food",
+    "demand_count": 8,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Lunch",
+    "cuisine": "North Indian",
+    "demand_count": 27,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Lunch",
+    "cuisine": "South Indian",
+    "demand_count": 19,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Lunch",
+    "cuisine": "Chinese",
+    "demand_count": 26,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Lunch",
+    "cuisine": "Mughlai",
+    "demand_count": 29,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Lunch",
+    "cuisine": "Fast Food",
+    "demand_count": 17,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Evening",
+    "cuisine": "North Indian",
+    "demand_count": 7,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Evening",
+    "cuisine": "South Indian",
+    "demand_count": 14,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Evening",
+    "cuisine": "Chinese",
+    "demand_count": 13,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Evening",
+    "cuisine": "Mughlai",
+    "demand_count": 10,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Evening",
+    "cuisine": "Fast Food",
+    "demand_count": 17,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Dinner",
+    "cuisine": "North Indian",
+    "demand_count": 32,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Dinner",
+    "cuisine": "South Indian",
+    "demand_count": 21,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Dinner",
+    "cuisine": "Chinese",
+    "demand_count": 28,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Dinner",
+    "cuisine": "Mughlai",
+    "demand_count": 38,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Dinner",
+    "cuisine": "Fast Food",
+    "demand_count": 21,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Late Night",
+    "cuisine": "North Indian",
+    "demand_count": 12,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Late Night",
+    "cuisine": "South Indian",
+    "demand_count": 9,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Late Night",
+    "cuisine": "Chinese",
+    "demand_count": 22,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Late Night",
+    "cuisine": "Mughlai",
+    "demand_count": 22,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-16",
+    "time_slot": "Late Night",
+    "cuisine": "Fast Food",
+    "demand_count": 26,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Breakfast",
+    "cuisine": "North Indian",
+    "demand_count": 6,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Breakfast",
+    "cuisine": "South Indian",
+    "demand_count": 11,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Breakfast",
+    "cuisine": "Chinese",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Breakfast",
+    "cuisine": "Mughlai",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Breakfast",
+    "cuisine": "Fast Food",
+    "demand_count": 8,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Lunch",
+    "cuisine": "North Indian",
+    "demand_count": 35,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Lunch",
+    "cuisine": "South Indian",
+    "demand_count": 19,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Lunch",
+    "cuisine": "Chinese",
+    "demand_count": 24,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Lunch",
+    "cuisine": "Mughlai",
+    "demand_count": 26,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Lunch",
+    "cuisine": "Fast Food",
+    "demand_count": 21,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Evening",
+    "cuisine": "North Indian",
+    "demand_count": 9,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Evening",
+    "cuisine": "South Indian",
+    "demand_count": 14,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Evening",
+    "cuisine": "Chinese",
+    "demand_count": 13,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Evening",
+    "cuisine": "Mughlai",
+    "demand_count": 9,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Evening",
+    "cuisine": "Fast Food",
+    "demand_count": 19,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Dinner",
+    "cuisine": "North Indian",
+    "demand_count": 35,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Dinner",
+    "cuisine": "South Indian",
+    "demand_count": 21,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Dinner",
+    "cuisine": "Chinese",
+    "demand_count": 32,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Dinner",
+    "cuisine": "Mughlai",
+    "demand_count": 35,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Dinner",
+    "cuisine": "Fast Food",
+    "demand_count": 20,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Late Night",
+    "cuisine": "North Indian",
+    "demand_count": 13,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Late Night",
+    "cuisine": "South Indian",
+    "demand_count": 9,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Late Night",
+    "cuisine": "Chinese",
+    "demand_count": 24,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Late Night",
+    "cuisine": "Mughlai",
+    "demand_count": 24,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-17",
+    "time_slot": "Late Night",
+    "cuisine": "Fast Food",
+    "demand_count": 25,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Breakfast",
+    "cuisine": "North Indian",
+    "demand_count": 4,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Breakfast",
+    "cuisine": "South Indian",
+    "demand_count": 7,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Breakfast",
+    "cuisine": "Chinese",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Breakfast",
+    "cuisine": "Mughlai",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Breakfast",
+    "cuisine": "Fast Food",
+    "demand_count": 6,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Lunch",
+    "cuisine": "North Indian",
+    "demand_count": 35,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Lunch",
+    "cuisine": "South Indian",
+    "demand_count": 21,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Lunch",
+    "cuisine": "Chinese",
+    "demand_count": 28,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Lunch",
+    "cuisine": "Mughlai",
+    "demand_count": 28,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Lunch",
+    "cuisine": "Fast Food",
+    "demand_count": 20,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Evening",
+    "cuisine": "North Indian",
+    "demand_count": 10,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Evening",
+    "cuisine": "South Indian",
+    "demand_count": 15,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Evening",
+    "cuisine": "Chinese",
+    "demand_count": 13,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Evening",
+    "cuisine": "Mughlai",
+    "demand_count": 11,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Evening",
+    "cuisine": "Fast Food",
+    "demand_count": 17,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Dinner",
+    "cuisine": "North Indian",
+    "demand_count": 35,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Dinner",
+    "cuisine": "South Indian",
+    "demand_count": 27,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Dinner",
+    "cuisine": "Chinese",
+    "demand_count": 36,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Dinner",
+    "cuisine": "Mughlai",
+    "demand_count": 39,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Dinner",
+    "cuisine": "Fast Food",
+    "demand_count": 30,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Late Night",
+    "cuisine": "North Indian",
+    "demand_count": 15,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Late Night",
+    "cuisine": "South Indian",
+    "demand_count": 12,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Late Night",
+    "cuisine": "Chinese",
+    "demand_count": 24,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Late Night",
+    "cuisine": "Mughlai",
+    "demand_count": 23,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-18",
+    "time_slot": "Late Night",
+    "cuisine": "Fast Food",
+    "demand_count": 39,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Breakfast",
+    "cuisine": "North Indian",
+    "demand_count": 6,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Breakfast",
+    "cuisine": "South Indian",
+    "demand_count": 8,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Breakfast",
+    "cuisine": "Chinese",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Breakfast",
+    "cuisine": "Mughlai",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Breakfast",
+    "cuisine": "Fast Food",
+    "demand_count": 5,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Lunch",
+    "cuisine": "North Indian",
+    "demand_count": 30,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Lunch",
+    "cuisine": "South Indian",
+    "demand_count": 22,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Lunch",
+    "cuisine": "Chinese",
+    "demand_count": 31,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Lunch",
+    "cuisine": "Mughlai",
+    "demand_count": 32,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Lunch",
+    "cuisine": "Fast Food",
+    "demand_count": 22,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Evening",
+    "cuisine": "North Indian",
+    "demand_count": 10,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Evening",
+    "cuisine": "South Indian",
+    "demand_count": 13,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Evening",
+    "cuisine": "Chinese",
+    "demand_count": 14,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Evening",
+    "cuisine": "Mughlai",
+    "demand_count": 10,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Evening",
+    "cuisine": "Fast Food",
+    "demand_count": 20,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Dinner",
+    "cuisine": "North Indian",
+    "demand_count": 45,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Dinner",
+    "cuisine": "South Indian",
+    "demand_count": 25,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Dinner",
+    "cuisine": "Chinese",
+    "demand_count": 36,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Dinner",
+    "cuisine": "Mughlai",
+    "demand_count": 38,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Dinner",
+    "cuisine": "Fast Food",
+    "demand_count": 32,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Late Night",
+    "cuisine": "North Indian",
+    "demand_count": 16,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Late Night",
+    "cuisine": "South Indian",
+    "demand_count": 14,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Late Night",
+    "cuisine": "Chinese",
+    "demand_count": 31,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Late Night",
+    "cuisine": "Mughlai",
+    "demand_count": 29,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-19",
+    "time_slot": "Late Night",
+    "cuisine": "Fast Food",
+    "demand_count": 31,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Breakfast",
+    "cuisine": "North Indian",
+    "demand_count": 6,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Breakfast",
+    "cuisine": "South Indian",
+    "demand_count": 8,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Breakfast",
+    "cuisine": "Chinese",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Breakfast",
+    "cuisine": "Mughlai",
+    "demand_count": 3,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Breakfast",
+    "cuisine": "Fast Food",
+    "demand_count": 6,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Lunch",
+    "cuisine": "North Indian",
+    "demand_count": 37,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Lunch",
+    "cuisine": "South Indian",
+    "demand_count": 22,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Lunch",
+    "cuisine": "Chinese",
+    "demand_count": 30,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Lunch",
+    "cuisine": "Mughlai",
+    "demand_count": 27,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Lunch",
+    "cuisine": "Fast Food",
+    "demand_count": 23,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Evening",
+    "cuisine": "North Indian",
+    "demand_count": 10,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Evening",
+    "cuisine": "South Indian",
+    "demand_count": 13,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Evening",
+    "cuisine": "Chinese",
+    "demand_count": 17,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Evening",
+    "cuisine": "Mughlai",
+    "demand_count": 11,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Evening",
+    "cuisine": "Fast Food",
+    "demand_count": 18,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Dinner",
+    "cuisine": "North Indian",
+    "demand_count": 45,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Dinner",
+    "cuisine": "South Indian",
+    "demand_count": 24,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Dinner",
+    "cuisine": "Chinese",
+    "demand_count": 31,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Dinner",
+    "cuisine": "Mughlai",
+    "demand_count": 39,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Dinner",
+    "cuisine": "Fast Food",
+    "demand_count": 28,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Late Night",
+    "cuisine": "North Indian",
+    "demand_count": 17,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Late Night",
+    "cuisine": "South Indian",
+    "demand_count": 14,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Late Night",
+    "cuisine": "Chinese",
+    "demand_count": 27,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Late Night",
+    "cuisine": "Mughlai",
+    "demand_count": 28,
+    "source_type": "synthetic_demo"
+  },
+  {
+    "date": "2026-12-20",
+    "time_slot": "Late Night",
+    "cuisine": "Fast Food",
+    "demand_count": 35,
+    "source_type": "synthetic_demo"
+  }
+]
