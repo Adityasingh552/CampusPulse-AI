@@ -1,197 +1,1061 @@
 [
   {
-    "id": "menu-01",
+    "id": 1,
+    "name": "Paneer Tikka Platter",
+    "restaurant_name": "Mint",
+    "cuisine": "North Indian",
+    "price": 270,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 28,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 2,
+    "name": "Dal Makhani with Naan",
+    "restaurant_name": "Mint",
+    "cuisine": "North Indian",
+    "price": 294,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 30,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 3,
     "name": "Rajma Chawal Bowl",
+    "restaurant_name": "Mint",
     "cuisine": "North Indian",
-    "price": 95,
+    "price": 216,
     "dietary": "veg",
     "time_slots": [
       "Lunch",
       "Dinner"
     ],
-    "rating": 4.5,
-    "popularity": 0.92,
-    "prep_time": 10,
-    "is_demo": true
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 30,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
   },
   {
-    "id": "menu-02",
+    "id": 4,
+    "name": "Chole Bhature Plate",
+    "restaurant_name": "Mint",
+    "cuisine": "North Indian",
+    "price": 225,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 28,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 5,
     "name": "Paneer Butter Masala Thali",
+    "restaurant_name": "Mint",
     "cuisine": "North Indian",
-    "price": 180,
+    "price": 315,
     "dietary": "veg",
     "time_slots": [
       "Lunch",
       "Dinner"
     ],
-    "rating": 4.6,
-    "popularity": 0.94,
-    "prep_time": 15,
-    "is_demo": true
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 30,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
   },
   {
-    "id": "menu-03",
-    "name": "Aloo Paratha with Curd & Pickle",
+    "id": 6,
+    "name": "Aloo Paratha Combo",
+    "restaurant_name": "Mint",
     "cuisine": "North Indian",
-    "price": 85,
+    "price": 204,
     "dietary": "veg",
     "time_slots": [
       "Breakfast",
       "Lunch",
       "Late Night"
     ],
-    "rating": 4.4,
-    "popularity": 0.88,
-    "prep_time": 12,
-    "is_demo": true
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 30,
+    "category": "Combos",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
   },
   {
-    "id": "menu-04",
-    "name": "Masala Dosa with Sambar",
+    "id": 7,
+    "name": "North Indian Deluxe Thali",
+    "restaurant_name": "Mint",
+    "cuisine": "North Indian",
+    "price": 350,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 28,
+    "category": "Combos",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 8,
+    "name": "Sweet Punjabi Lassi",
+    "restaurant_name": "Mint",
+    "cuisine": "North Indian",
+    "price": 126,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Dinner"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 30,
+    "category": "Beverages",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 9,
+    "name": "Crispy Medu Vada (2 pcs)",
+    "restaurant_name": "Gods Own Cafe",
     "cuisine": "South Indian",
+    "price": 72,
+    "dietary": "veg",
+    "time_slots": [
+      "Breakfast",
+      "Evening",
+      "Dinner"
+    ],
+    "rating": 4.4,
+    "popularity": 0.89,
+    "prep_time": 19,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 10,
+    "name": "Ghee Podi Idli",
+    "restaurant_name": "Gods Own Cafe",
+    "cuisine": "South Indian",
+    "price": 93,
+    "dietary": "veg",
+    "time_slots": [
+      "Breakfast",
+      "Evening",
+      "Dinner"
+    ],
+    "rating": 4.4,
+    "popularity": 0.89,
+    "prep_time": 21,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 11,
+    "name": "Masala Dosa with Sambar",
+    "restaurant_name": "Gods Own Cafe",
+    "cuisine": "South Indian",
+    "price": 98,
+    "dietary": "veg",
+    "time_slots": [
+      "Breakfast",
+      "Evening",
+      "Dinner"
+    ],
+    "rating": 4.4,
+    "popularity": 0.89,
+    "prep_time": 23,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 12,
+    "name": "Mysore Masala Dosa",
+    "restaurant_name": "Gods Own Cafe",
+    "cuisine": "South Indian",
+    "price": 117,
+    "dietary": "veg",
+    "time_slots": [
+      "Breakfast",
+      "Evening",
+      "Dinner"
+    ],
+    "rating": 4.4,
+    "popularity": 0.89,
+    "prep_time": 19,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 13,
+    "name": "Onion Tomato Uttapam",
+    "restaurant_name": "Gods Own Cafe",
+    "cuisine": "South Indian",
+    "price": 108,
+    "dietary": "veg",
+    "time_slots": [
+      "Breakfast",
+      "Evening",
+      "Dinner"
+    ],
+    "rating": 4.4,
+    "popularity": 0.89,
+    "prep_time": 21,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 14,
+    "name": "Rava Dosa Platter",
+    "restaurant_name": "Gods Own Cafe",
+    "cuisine": "South Indian",
+    "price": 128,
+    "dietary": "veg",
+    "time_slots": [
+      "Breakfast",
+      "Evening",
+      "Dinner"
+    ],
+    "rating": 4.4,
+    "popularity": 0.89,
+    "prep_time": 23,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 15,
+    "name": "South Indian Mini Tiffin Combo",
+    "restaurant_name": "Gods Own Cafe",
+    "cuisine": "South Indian",
+    "price": 158,
+    "dietary": "veg",
+    "time_slots": [
+      "Breakfast",
+      "Evening",
+      "Dinner"
+    ],
+    "rating": 4.4,
+    "popularity": 0.89,
+    "prep_time": 19,
+    "category": "Combos",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 16,
+    "name": "Madras Filter Coffee",
+    "restaurant_name": "Gods Own Cafe",
+    "cuisine": "South Indian",
+    "price": 57,
+    "dietary": "veg",
+    "time_slots": [
+      "Breakfast",
+      "Evening",
+      "Late Night"
+    ],
+    "rating": 4.4,
+    "popularity": 0.89,
+    "prep_time": 21,
+    "category": "Beverages",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 17,
+    "name": "Steamed Veg Momos (8 pcs)",
+    "restaurant_name": "Momo Sa-Khang By Kailash Kitchen",
+    "cuisine": "Chinese",
+    "price": 124,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.7,
+    "popularity": 0.92,
+    "prep_time": 21,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 18,
+    "name": "Crispy Veg Spring Rolls",
+    "restaurant_name": "Momo Sa-Khang By Kailash Kitchen",
+    "cuisine": "Chinese",
+    "price": 136,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.7,
+    "popularity": 0.92,
+    "prep_time": 23,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 19,
+    "name": "Chilli Paneer Dry",
+    "restaurant_name": "Momo Sa-Khang By Kailash Kitchen",
+    "cuisine": "Chinese",
+    "price": 190,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.7,
+    "popularity": 0.92,
+    "prep_time": 25,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 20,
+    "name": "Veg Hakka Noodles",
+    "restaurant_name": "Momo Sa-Khang By Kailash Kitchen",
+    "cuisine": "Chinese",
+    "price": 152,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.7,
+    "popularity": 0.92,
+    "prep_time": 21,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 21,
+    "name": "Chicken Schezwan Noodles",
+    "restaurant_name": "Momo Sa-Khang By Kailash Kitchen",
+    "cuisine": "Chinese",
+    "price": 196,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.7,
+    "popularity": 0.92,
+    "prep_time": 23,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 22,
+    "name": "Veg Manchurian Fried Rice",
+    "restaurant_name": "Momo Sa-Khang By Kailash Kitchen",
+    "cuisine": "Chinese",
+    "price": 184,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.7,
+    "popularity": 0.92,
+    "prep_time": 25,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 23,
+    "name": "Momos & Noodles Combo",
+    "restaurant_name": "Momo Sa-Khang By Kailash Kitchen",
+    "cuisine": "Chinese",
+    "price": 236,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.7,
+    "popularity": 0.92,
+    "prep_time": 21,
+    "category": "Combos",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 24,
+    "name": "Peach Iced Tea",
+    "restaurant_name": "Momo Sa-Khang By Kailash Kitchen",
+    "cuisine": "Chinese",
+    "price": 84,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.7,
+    "popularity": 0.92,
+    "prep_time": 23,
+    "category": "Beverages",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 25,
+    "name": "Chicken Tikka Skewers",
+    "restaurant_name": "Sharief Bhai",
+    "cuisine": "Mughlai",
+    "price": 350,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Evening",
+      "Dinner"
+    ],
+    "rating": 4.3,
+    "popularity": 0.87,
+    "prep_time": 14,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 26,
+    "name": "Mutton Seekh Kebab",
+    "restaurant_name": "Sharief Bhai",
+    "cuisine": "Mughlai",
+    "price": 350,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Evening",
+      "Dinner"
+    ],
+    "rating": 4.3,
+    "popularity": 0.87,
+    "prep_time": 16,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 27,
+    "name": "Paneer Malai Tikka",
+    "restaurant_name": "Sharief Bhai",
+    "cuisine": "Mughlai",
+    "price": 329,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner"
+    ],
+    "rating": 4.3,
+    "popularity": 0.87,
+    "prep_time": 18,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 28,
+    "name": "Butter Chicken with Naan",
+    "restaurant_name": "Sharief Bhai",
+    "cuisine": "Mughlai",
+    "price": 350,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.3,
+    "popularity": 0.87,
+    "prep_time": 14,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 29,
+    "name": "Chicken Seekh Roll",
+    "restaurant_name": "Sharief Bhai",
+    "cuisine": "Mughlai",
+    "price": 273,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.3,
+    "popularity": 0.87,
+    "prep_time": 16,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 30,
+    "name": "Kadhai Chicken Bowl",
+    "restaurant_name": "Sharief Bhai",
+    "cuisine": "Mughlai",
+    "price": 350,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.3,
+    "popularity": 0.87,
+    "prep_time": 18,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 31,
+    "name": "Kebab & Biryani Combo",
+    "restaurant_name": "Sharief Bhai",
+    "cuisine": "Mughlai",
+    "price": 350,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.3,
+    "popularity": 0.87,
+    "prep_time": 14,
+    "category": "Combos",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 32,
+    "name": "Rose Mint Sharbat",
+    "restaurant_name": "Sharief Bhai",
+    "cuisine": "Mughlai",
+    "price": 126,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Dinner"
+    ],
+    "rating": 4.3,
+    "popularity": 0.87,
+    "prep_time": 16,
+    "category": "Beverages",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 33,
+    "name": "Chicken Kebab Starter",
+    "restaurant_name": "Nusrats",
+    "cuisine": "Biryani",
+    "price": 132,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Evening",
+      "Dinner"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 28,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 34,
+    "name": "Hyderabadi Chicken Dum Biryani",
+    "restaurant_name": "Nusrats",
+    "cuisine": "Biryani",
+    "price": 158,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 30,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 35,
+    "name": "Paneer Dum Biryani",
+    "restaurant_name": "Nusrats",
+    "cuisine": "Biryani",
+    "price": 138,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 30,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 36,
+    "name": "Egg Masala Biryani",
+    "restaurant_name": "Nusrats",
+    "cuisine": "Biryani",
+    "price": 128,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 28,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 37,
+    "name": "Mutton Dum Biryani",
+    "restaurant_name": "Nusrats",
+    "cuisine": "Biryani",
+    "price": 188,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 30,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 38,
+    "name": "Veg Subz Biryani",
+    "restaurant_name": "Nusrats",
+    "cuisine": "Biryani",
+    "price": 123,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 30,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 39,
+    "name": "Biryani & Raita Combo",
+    "restaurant_name": "Nusrats",
+    "cuisine": "Biryani",
+    "price": 174,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 28,
+    "category": "Combos",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 40,
+    "name": "Masala Chaas",
+    "restaurant_name": "Nusrats",
+    "cuisine": "Biryani",
+    "price": 51,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Dinner"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 30,
+    "category": "Beverages",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 41,
+    "name": "Peri Peri Fries",
+    "restaurant_name": "Shakes Theory",
+    "cuisine": "Fast Food",
+    "price": 84,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.5,
+    "popularity": 0.89,
+    "prep_time": 14,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 42,
+    "name": "Cheesy Garlic Bread",
+    "restaurant_name": "Shakes Theory",
+    "cuisine": "Fast Food",
+    "price": 93,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.5,
+    "popularity": 0.89,
+    "prep_time": 16,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 43,
+    "name": "Aloo Tikki Burger",
+    "restaurant_name": "Shakes Theory",
+    "cuisine": "Fast Food",
+    "price": 78,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.5,
+    "popularity": 0.89,
+    "prep_time": 18,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 44,
+    "name": "Crispy Chicken Burger",
+    "restaurant_name": "Shakes Theory",
+    "cuisine": "Fast Food",
+    "price": 129,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.5,
+    "popularity": 0.89,
+    "prep_time": 14,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 45,
+    "name": "Margherita Pizza (8\")",
+    "restaurant_name": "Shakes Theory",
+    "cuisine": "Fast Food",
+    "price": 153,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.5,
+    "popularity": 0.89,
+    "prep_time": 16,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 46,
+    "name": "Tandoori Paneer Wrap",
+    "restaurant_name": "Shakes Theory",
+    "cuisine": "Fast Food",
+    "price": 126,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.5,
+    "popularity": 0.89,
+    "prep_time": 18,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 47,
+    "name": "Burger & Fries Combo",
+    "restaurant_name": "Shakes Theory",
+    "cuisine": "Fast Food",
+    "price": 172,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.5,
+    "popularity": 0.89,
+    "prep_time": 14,
+    "category": "Combos",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 48,
+    "name": "Classic Cold Coffee",
+    "restaurant_name": "Shakes Theory",
+    "cuisine": "Fast Food",
     "price": 75,
     "dietary": "veg",
     "time_slots": [
       "Breakfast",
       "Evening",
-      "Dinner"
-    ],
-    "rating": 4.7,
-    "popularity": 0.95,
-    "prep_time": 10,
-    "is_demo": true
-  },
-  {
-    "id": "menu-05",
-    "name": "Idli Vada Combo",
-    "cuisine": "South Indian",
-    "price": 60,
-    "dietary": "veg",
-    "time_slots": [
-      "Breakfast",
-      "Evening"
-    ],
-    "rating": 4.3,
-    "popularity": 0.84,
-    "prep_time": 8,
-    "is_demo": true
-  },
-  {
-    "id": "menu-06",
-    "name": "Egg Kothu Parotta",
-    "cuisine": "South Indian",
-    "price": 130,
-    "dietary": "non-veg",
-    "time_slots": [
-      "Dinner",
       "Late Night"
     ],
     "rating": 4.5,
-    "popularity": 0.87,
-    "prep_time": 14,
-    "is_demo": true
-  },
-  {
-    "id": "menu-07",
-    "name": "Veg Hakka Noodles",
-    "cuisine": "Chinese",
-    "price": 110,
-    "dietary": "veg",
-    "time_slots": [
-      "Lunch",
-      "Evening",
-      "Dinner",
-      "Late Night"
-    ],
-    "rating": 4.3,
     "popularity": 0.89,
-    "prep_time": 12,
-    "is_demo": true
-  },
-  {
-    "id": "menu-08",
-    "name": "Chicken Manchurian Fried Rice",
-    "cuisine": "Chinese",
-    "price": 165,
-    "dietary": "non-veg",
-    "time_slots": [
-      "Lunch",
-      "Dinner",
-      "Late Night"
-    ],
-    "rating": 4.6,
-    "popularity": 0.93,
     "prep_time": 16,
-    "is_demo": true
+    "category": "Beverages",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
   },
   {
-    "id": "menu-09",
-    "name": "Chilli Paneer Dry Bowl",
-    "cuisine": "Chinese",
-    "price": 145,
+    "id": 49,
+    "name": "Choco Lava Cake",
+    "restaurant_name": "Nic Natural Ice Creams",
+    "cuisine": "Desserts",
+    "price": 82,
     "dietary": "veg",
     "time_slots": [
       "Evening",
-      "Dinner",
-      "Late Night"
-    ],
-    "rating": 4.4,
-    "popularity": 0.85,
-    "prep_time": 14,
-    "is_demo": true
-  },
-  {
-    "id": "menu-10",
-    "name": "Chicken Dum Biryani",
-    "cuisine": "Mughlai",
-    "price": 210,
-    "dietary": "non-veg",
-    "time_slots": [
-      "Lunch",
       "Dinner",
       "Late Night"
     ],
     "rating": 4.8,
-    "popularity": 0.98,
-    "prep_time": 18,
-    "is_demo": true
-  },
-  {
-    "id": "menu-11",
-    "name": "Veg Shahi Biryani",
-    "cuisine": "Mughlai",
-    "price": 160,
-    "dietary": "veg",
-    "time_slots": [
-      "Lunch",
-      "Dinner"
-    ],
-    "rating": 4.2,
-    "popularity": 0.78,
+    "popularity": 0.93,
     "prep_time": 15,
-    "is_demo": true
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
   },
   {
-    "id": "menu-12",
-    "name": "Chicken Seekh Roll",
-    "cuisine": "Mughlai",
-    "price": 140,
-    "dietary": "non-veg",
+    "id": 50,
+    "name": "Belgian Chocolate Waffle",
+    "restaurant_name": "Nic Natural Ice Creams",
+    "cuisine": "Desserts",
+    "price": 114,
+    "dietary": "veg",
     "time_slots": [
       "Evening",
       "Dinner",
       "Late Night"
     ],
-    "rating": 4.5,
-    "popularity": 0.9,
-    "prep_time": 12,
-    "is_demo": true
+    "rating": 4.8,
+    "popularity": 0.93,
+    "prep_time": 17,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
   },
   {
-    "id": "menu-13",
-    "name": "Cheese Masala Maggi",
-    "cuisine": "Fast Food",
-    "price": 65,
+    "id": 51,
+    "name": "Brownie Sundae Bowl",
+    "restaurant_name": "Nic Natural Ice Creams",
+    "cuisine": "Desserts",
+    "price": 110,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.8,
+    "popularity": 0.93,
+    "prep_time": 19,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 52,
+    "name": "Gulab Jamun (2 pcs)",
+    "restaurant_name": "Nic Natural Ice Creams",
+    "cuisine": "Desserts",
+    "price": 54,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.8,
+    "popularity": 0.93,
+    "prep_time": 15,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 53,
+    "name": "Red Velvet Pastry",
+    "restaurant_name": "Nic Natural Ice Creams",
+    "cuisine": "Desserts",
+    "price": 86,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.8,
+    "popularity": 0.93,
+    "prep_time": 17,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 54,
+    "name": "Vanilla Cupcake Box",
+    "restaurant_name": "Nic Natural Ice Creams",
+    "cuisine": "Desserts",
+    "price": 106,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.8,
+    "popularity": 0.93,
+    "prep_time": 19,
+    "category": "Combos",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 55,
+    "name": "Dessert Tasting Combo",
+    "restaurant_name": "Nic Natural Ice Creams",
+    "cuisine": "Desserts",
+    "price": 142,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.8,
+    "popularity": 0.93,
+    "prep_time": 15,
+    "category": "Combos",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 56,
+    "name": "Thick Chocolate Shake",
+    "restaurant_name": "Nic Natural Ice Creams",
+    "cuisine": "Desserts",
+    "price": 79,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.8,
+    "popularity": 0.93,
+    "prep_time": 17,
+    "category": "Beverages",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 57,
+    "name": "Bun Maska Toast",
+    "restaurant_name": "The Hole in the Wall Cafe",
+    "cuisine": "Cafe",
+    "price": 135,
     "dietary": "veg",
     "time_slots": [
       "Breakfast",
@@ -199,40 +1063,1049 @@
       "Late Night"
     ],
     "rating": 4.6,
-    "popularity": 0.96,
-    "prep_time": 8,
-    "is_demo": true
+    "popularity": 0.94,
+    "prep_time": 14,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
   },
   {
-    "id": "menu-14",
-    "name": "Crispy Veg Burger & Fries",
-    "cuisine": "Fast Food",
-    "price": 125,
+    "id": 58,
+    "name": "Veg Grilled Sandwich",
+    "restaurant_name": "The Hole in the Wall Cafe",
+    "cuisine": "Cafe",
+    "price": 216,
+    "dietary": "veg",
+    "time_slots": [
+      "Breakfast",
+      "Evening",
+      "Late Night"
+    ],
+    "rating": 4.6,
+    "popularity": 0.94,
+    "prep_time": 16,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 59,
+    "name": "White Sauce Penne Pasta",
+    "restaurant_name": "The Hole in the Wall Cafe",
+    "cuisine": "Cafe",
+    "price": 294,
     "dietary": "veg",
     "time_slots": [
       "Lunch",
       "Evening",
       "Late Night"
     ],
-    "rating": 4.2,
-    "popularity": 0.82,
-    "prep_time": 11,
-    "is_demo": true
+    "rating": 4.6,
+    "popularity": 0.94,
+    "prep_time": 18,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
   },
   {
-    "id": "menu-15",
-    "name": "Spicy Chicken Shawarma Wrap",
-    "cuisine": "Fast Food",
-    "price": 135,
+    "id": 60,
+    "name": "Chicken Club Sandwich",
+    "restaurant_name": "The Hole in the Wall Cafe",
+    "cuisine": "Cafe",
+    "price": 288,
     "dietary": "non-veg",
+    "time_slots": [
+      "Breakfast",
+      "Evening",
+      "Late Night"
+    ],
+    "rating": 4.6,
+    "popularity": 0.94,
+    "prep_time": 14,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 61,
+    "name": "Cheese Masala Maggi",
+    "restaurant_name": "The Hole in the Wall Cafe",
+    "cuisine": "Cafe",
+    "price": 168,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Late Night"
+    ],
+    "rating": 4.6,
+    "popularity": 0.94,
+    "prep_time": 16,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 62,
+    "name": "Mushroom Melt Panini",
+    "restaurant_name": "The Hole in the Wall Cafe",
+    "cuisine": "Cafe",
+    "price": 264,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Late Night"
+    ],
+    "rating": 4.6,
+    "popularity": 0.94,
+    "prep_time": 18,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 63,
+    "name": "Sandwich & Coffee Combo",
+    "restaurant_name": "The Hole in the Wall Cafe",
+    "cuisine": "Cafe",
+    "price": 345,
+    "dietary": "veg",
+    "time_slots": [
+      "Breakfast",
+      "Evening",
+      "Late Night"
+    ],
+    "rating": 4.6,
+    "popularity": 0.94,
+    "prep_time": 14,
+    "category": "Combos",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 64,
+    "name": "Iced Caramel Latte",
+    "restaurant_name": "The Hole in the Wall Cafe",
+    "cuisine": "Cafe",
+    "price": 192,
+    "dietary": "veg",
+    "time_slots": [
+      "Breakfast",
+      "Evening",
+      "Late Night"
+    ],
+    "rating": 4.6,
+    "popularity": 0.94,
+    "prep_time": 16,
+    "category": "Beverages",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 65,
+    "name": "Choco Lava Cake",
+    "restaurant_name": "Natural Ice Cream",
+    "cuisine": "Desserts",
+    "price": 102,
+    "dietary": "veg",
     "time_slots": [
       "Evening",
       "Dinner",
       "Late Night"
     ],
-    "rating": 4.7,
+    "rating": 4.8,
     "popularity": 0.91,
-    "prep_time": 10,
-    "is_demo": true
+    "prep_time": 17,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 66,
+    "name": "Belgian Chocolate Waffle",
+    "restaurant_name": "Natural Ice Cream",
+    "cuisine": "Desserts",
+    "price": 142,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.8,
+    "popularity": 0.91,
+    "prep_time": 19,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 67,
+    "name": "Brownie Sundae Bowl",
+    "restaurant_name": "Natural Ice Cream",
+    "cuisine": "Desserts",
+    "price": 138,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.8,
+    "popularity": 0.91,
+    "prep_time": 21,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 68,
+    "name": "Gulab Jamun (2 pcs)",
+    "restaurant_name": "Natural Ice Cream",
+    "cuisine": "Desserts",
+    "price": 68,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.8,
+    "popularity": 0.91,
+    "prep_time": 17,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 69,
+    "name": "Red Velvet Pastry",
+    "restaurant_name": "Natural Ice Cream",
+    "cuisine": "Desserts",
+    "price": 108,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.8,
+    "popularity": 0.91,
+    "prep_time": 19,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 70,
+    "name": "Vanilla Cupcake Box",
+    "restaurant_name": "Natural Ice Cream",
+    "cuisine": "Desserts",
+    "price": 132,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.8,
+    "popularity": 0.91,
+    "prep_time": 21,
+    "category": "Combos",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 71,
+    "name": "Dessert Tasting Combo",
+    "restaurant_name": "Natural Ice Cream",
+    "cuisine": "Desserts",
+    "price": 177,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.8,
+    "popularity": 0.91,
+    "prep_time": 17,
+    "category": "Combos",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 72,
+    "name": "Thick Chocolate Shake",
+    "restaurant_name": "Natural Ice Cream",
+    "cuisine": "Desserts",
+    "price": 99,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.8,
+    "popularity": 0.91,
+    "prep_time": 19,
+    "category": "Beverages",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 73,
+    "name": "Bun Maska Toast",
+    "restaurant_name": "Lot Like Crepes",
+    "cuisine": "Cafe",
+    "price": 124,
+    "dietary": "veg",
+    "time_slots": [
+      "Breakfast",
+      "Evening",
+      "Late Night"
+    ],
+    "rating": 4.6,
+    "popularity": 0.92,
+    "prep_time": 15,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 74,
+    "name": "Veg Grilled Sandwich",
+    "restaurant_name": "Lot Like Crepes",
+    "cuisine": "Cafe",
+    "price": 198,
+    "dietary": "veg",
+    "time_slots": [
+      "Breakfast",
+      "Evening",
+      "Late Night"
+    ],
+    "rating": 4.6,
+    "popularity": 0.92,
+    "prep_time": 17,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 75,
+    "name": "White Sauce Penne Pasta",
+    "restaurant_name": "Lot Like Crepes",
+    "cuisine": "Cafe",
+    "price": 270,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Late Night"
+    ],
+    "rating": 4.6,
+    "popularity": 0.92,
+    "prep_time": 19,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 76,
+    "name": "Chicken Club Sandwich",
+    "restaurant_name": "Lot Like Crepes",
+    "cuisine": "Cafe",
+    "price": 264,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Breakfast",
+      "Evening",
+      "Late Night"
+    ],
+    "rating": 4.6,
+    "popularity": 0.92,
+    "prep_time": 15,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 77,
+    "name": "Cheese Masala Maggi",
+    "restaurant_name": "Lot Like Crepes",
+    "cuisine": "Cafe",
+    "price": 154,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Late Night"
+    ],
+    "rating": 4.6,
+    "popularity": 0.92,
+    "prep_time": 17,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 78,
+    "name": "Mushroom Melt Panini",
+    "restaurant_name": "Lot Like Crepes",
+    "cuisine": "Cafe",
+    "price": 242,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Late Night"
+    ],
+    "rating": 4.6,
+    "popularity": 0.92,
+    "prep_time": 19,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 79,
+    "name": "Sandwich & Coffee Combo",
+    "restaurant_name": "Lot Like Crepes",
+    "cuisine": "Cafe",
+    "price": 316,
+    "dietary": "veg",
+    "time_slots": [
+      "Breakfast",
+      "Evening",
+      "Late Night"
+    ],
+    "rating": 4.6,
+    "popularity": 0.92,
+    "prep_time": 15,
+    "category": "Combos",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 80,
+    "name": "Iced Caramel Latte",
+    "restaurant_name": "Lot Like Crepes",
+    "cuisine": "Cafe",
+    "price": 176,
+    "dietary": "veg",
+    "time_slots": [
+      "Breakfast",
+      "Evening",
+      "Late Night"
+    ],
+    "rating": 4.6,
+    "popularity": 0.92,
+    "prep_time": 17,
+    "category": "Beverages",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 81,
+    "name": "Peri Peri Fries",
+    "restaurant_name": "Agrawals Juice And Fast Food Centre",
+    "cuisine": "Fast Food",
+    "price": 168,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 16,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 82,
+    "name": "Cheesy Garlic Bread",
+    "restaurant_name": "Agrawals Juice And Fast Food Centre",
+    "cuisine": "Fast Food",
+    "price": 186,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 18,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 83,
+    "name": "Aloo Tikki Burger",
+    "restaurant_name": "Agrawals Juice And Fast Food Centre",
+    "cuisine": "Fast Food",
+    "price": 156,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 20,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 84,
+    "name": "Crispy Chicken Burger",
+    "restaurant_name": "Agrawals Juice And Fast Food Centre",
+    "cuisine": "Fast Food",
+    "price": 258,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 16,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 85,
+    "name": "Margherita Pizza (8\")",
+    "restaurant_name": "Agrawals Juice And Fast Food Centre",
+    "cuisine": "Fast Food",
+    "price": 306,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 18,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 86,
+    "name": "Tandoori Paneer Wrap",
+    "restaurant_name": "Agrawals Juice And Fast Food Centre",
+    "cuisine": "Fast Food",
+    "price": 252,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 20,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 87,
+    "name": "Burger & Fries Combo",
+    "restaurant_name": "Agrawals Juice And Fast Food Centre",
+    "cuisine": "Fast Food",
+    "price": 345,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 16,
+    "category": "Combos",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 88,
+    "name": "Classic Cold Coffee",
+    "restaurant_name": "Agrawals Juice And Fast Food Centre",
+    "cuisine": "Fast Food",
+    "price": 150,
+    "dietary": "veg",
+    "time_slots": [
+      "Breakfast",
+      "Evening",
+      "Late Night"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 18,
+    "category": "Beverages",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 89,
+    "name": "Steamed Veg Momos (8 pcs)",
+    "restaurant_name": "HOMMS",
+    "cuisine": "Chinese",
+    "price": 93,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.5,
+    "popularity": 0.89,
+    "prep_time": 13,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 90,
+    "name": "Crispy Veg Spring Rolls",
+    "restaurant_name": "HOMMS",
+    "cuisine": "Chinese",
+    "price": 102,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.5,
+    "popularity": 0.89,
+    "prep_time": 15,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 91,
+    "name": "Chilli Paneer Dry",
+    "restaurant_name": "HOMMS",
+    "cuisine": "Chinese",
+    "price": 142,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.5,
+    "popularity": 0.89,
+    "prep_time": 17,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 92,
+    "name": "Veg Hakka Noodles",
+    "restaurant_name": "HOMMS",
+    "cuisine": "Chinese",
+    "price": 114,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.5,
+    "popularity": 0.89,
+    "prep_time": 13,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 93,
+    "name": "Chicken Schezwan Noodles",
+    "restaurant_name": "HOMMS",
+    "cuisine": "Chinese",
+    "price": 147,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.5,
+    "popularity": 0.89,
+    "prep_time": 15,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 94,
+    "name": "Veg Manchurian Fried Rice",
+    "restaurant_name": "HOMMS",
+    "cuisine": "Chinese",
+    "price": 138,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.5,
+    "popularity": 0.89,
+    "prep_time": 17,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 95,
+    "name": "Momos & Noodles Combo",
+    "restaurant_name": "HOMMS",
+    "cuisine": "Chinese",
+    "price": 177,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.5,
+    "popularity": 0.89,
+    "prep_time": 13,
+    "category": "Combos",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 96,
+    "name": "Peach Iced Tea",
+    "restaurant_name": "HOMMS",
+    "cuisine": "Chinese",
+    "price": 63,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner",
+      "Late Night"
+    ],
+    "rating": 4.5,
+    "popularity": 0.89,
+    "prep_time": 15,
+    "category": "Beverages",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 97,
+    "name": "Paneer Tikka Platter",
+    "restaurant_name": "Govi'S Organic Foods",
+    "cuisine": "North Indian",
+    "price": 270,
+    "dietary": "veg",
+    "time_slots": [
+      "Evening",
+      "Dinner"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 18,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 98,
+    "name": "Dal Makhani with Naan",
+    "restaurant_name": "Govi'S Organic Foods",
+    "cuisine": "North Indian",
+    "price": 294,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 20,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 99,
+    "name": "Rajma Chawal Bowl",
+    "restaurant_name": "Govi'S Organic Foods",
+    "cuisine": "North Indian",
+    "price": 216,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 22,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 100,
+    "name": "Chole Bhature Plate",
+    "restaurant_name": "Govi'S Organic Foods",
+    "cuisine": "North Indian",
+    "price": 225,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 18,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 101,
+    "name": "Paneer Butter Masala Thali",
+    "restaurant_name": "Govi'S Organic Foods",
+    "cuisine": "North Indian",
+    "price": 315,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 20,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 102,
+    "name": "Aloo Paratha Combo",
+    "restaurant_name": "Govi'S Organic Foods",
+    "cuisine": "North Indian",
+    "price": 204,
+    "dietary": "veg",
+    "time_slots": [
+      "Breakfast",
+      "Lunch",
+      "Late Night"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 22,
+    "category": "Combos",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 103,
+    "name": "North Indian Deluxe Thali",
+    "restaurant_name": "Govi'S Organic Foods",
+    "cuisine": "North Indian",
+    "price": 350,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 18,
+    "category": "Combos",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 104,
+    "name": "Sweet Punjabi Lassi",
+    "restaurant_name": "Govi'S Organic Foods",
+    "cuisine": "North Indian",
+    "price": 126,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Dinner"
+    ],
+    "rating": 4.7,
+    "popularity": 0.9,
+    "prep_time": 20,
+    "category": "Beverages",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 105,
+    "name": "Chicken Kebab Starter",
+    "restaurant_name": "Zamindar",
+    "cuisine": "Biryani",
+    "price": 264,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Evening",
+      "Dinner"
+    ],
+    "rating": 4.4,
+    "popularity": 0.89,
+    "prep_time": 24,
+    "category": "Starters",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 106,
+    "name": "Hyderabadi Chicken Dum Biryani",
+    "restaurant_name": "Zamindar",
+    "cuisine": "Biryani",
+    "price": 315,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.4,
+    "popularity": 0.89,
+    "prep_time": 26,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 107,
+    "name": "Paneer Dum Biryani",
+    "restaurant_name": "Zamindar",
+    "cuisine": "Biryani",
+    "price": 276,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.4,
+    "popularity": 0.89,
+    "prep_time": 28,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 108,
+    "name": "Egg Masala Biryani",
+    "restaurant_name": "Zamindar",
+    "cuisine": "Biryani",
+    "price": 255,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.4,
+    "popularity": 0.89,
+    "prep_time": 24,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 109,
+    "name": "Mutton Dum Biryani",
+    "restaurant_name": "Zamindar",
+    "cuisine": "Biryani",
+    "price": 350,
+    "dietary": "non-veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.4,
+    "popularity": 0.89,
+    "prep_time": 26,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 110,
+    "name": "Veg Subz Biryani",
+    "restaurant_name": "Zamindar",
+    "cuisine": "Biryani",
+    "price": 246,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.4,
+    "popularity": 0.89,
+    "prep_time": 28,
+    "category": "Mains",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 111,
+    "name": "Biryani & Raita Combo",
+    "restaurant_name": "Zamindar",
+    "cuisine": "Biryani",
+    "price": 348,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Dinner"
+    ],
+    "rating": 4.4,
+    "popularity": 0.89,
+    "prep_time": 24,
+    "category": "Combos",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
+  },
+  {
+    "id": 112,
+    "name": "Masala Chaas",
+    "restaurant_name": "Zamindar",
+    "cuisine": "Biryani",
+    "price": 102,
+    "dietary": "veg",
+    "time_slots": [
+      "Lunch",
+      "Evening",
+      "Dinner"
+    ],
+    "rating": 4.4,
+    "popularity": 0.89,
+    "prep_time": 26,
+    "category": "Beverages",
+    "is_demo": true,
+    "source_type": "kaggle_public_dataset"
   }
 ]

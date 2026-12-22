@@ -1,18 +1,16 @@
 import json
-from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Optional
 from uuid import uuid4
 
-from fastapi import FastAPI, Query
+from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
 BASE_DIR = Path(__file__).resolve().parent
-TIME_SLOT_ORDER = ["Breakfast", "Lunch", "Evening", "Dinner", "Late Night"]
-
-
+CO_ORDER_RADIUS_KM = 10.0
+SOLO_DEMO_DELIVERY_FEE = 40
 def load_json(filename: str) -> list[dict]:
     path = BASE_DIR / filename
     if not path.exists():
@@ -20,9 +18,32 @@ def load_json(filename: str) -> list[dict]:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-menu_items: list[dict] = load_json("menu_items.json")
+raw_menu_items: list[dict] = load_json("menu_items.json")
+menu_items: list[dict] = [
+    {
+        **item,
+        "name": str(item.get("name", "")).strip(),
+        "restaurant_name": str(item.get("restaurant_name", "")).strip(),
+        "cuisine": str(item.get("cuisine", "")).strip(),
+        "category": str(item.get("category", "Mains")).strip(),
+    }
+    for item in raw_menu_items
+]
 meal_intents: list[dict] = load_json("meal_intents.json")
-demand_aggregates: list[dict] = load_json("demand_aggregates.json")
+
+SORTED_RESTAURANTS: list[str] = sorted(
+    {item["restaurant_name"] for item in menu_items if item["restaurant_name"]}
+)
+MENU_RESTAURANT_MAP: dict[str, str] = {r.lower(): r for r in SORTED_RESTAURANTS}
+SORTED_CUISINES: list[str] = sorted(
+    {item["cuisine"] for item in menu_items if item["cuisine"]}
+)
+DEFAULT_RESTAURANTS: dict[str, str] = {}
+for menu_item in menu_items:
+    c_key = menu_item["cuisine"].strip().lower()
+    if c_key and c_key not in DEFAULT_RESTAURANTS and menu_item["restaurant_name"]:
+        DEFAULT_RESTAURANTS[c_key] = menu_item["restaurant_name"]
+RESTAURANT_TO_CUISINE = {v.lower(): k for k, v in DEFAULT_RESTAURANTS.items()}
 
 app = FastAPI(title="CampusPulse AI API")
 
@@ -40,14 +61,30 @@ class RecommendationRequest(BaseModel):
     preferred_cuisines: list[str] = Field(default_factory=list)
     dietary: Optional[str] = None
     time_slot: Optional[str] = None
+    restaurant_name: Optional[str] = None
 
 
 class MealIntentCreate(BaseModel):
     student_alias: str = Field(..., min_length=1, max_length=64)
-    campus_zone: str = Field(..., min_length=1, max_length=100)
+    location_name: Optional[str] = Field(default=None, max_length=120)
+    campus_zone: Optional[str] = Field(default=None, max_length=120)
+    distance_from_restaurant_km: float = Field(default=3.5, ge=0.1, le=50.0)
     cuisine: str = Field(..., min_length=1, max_length=64)
+    dish_name: Optional[str] = Field(default=None, max_length=120)
+    restaurant_name: Optional[str] = Field(default=None, max_length=120)
     time_window: str = Field(..., min_length=1, max_length=64)
-    budget_band: str = Field(..., min_length=1, max_length=64)
+    custom_budget: int = Field(default=180, ge=50, le=5000)
+    budget_band: Optional[str] = Field(default=None, max_length=64)
+    max_members: int = Field(default=4, ge=2, le=4)
+
+
+class MealIntentJoin(BaseModel):
+    student_alias: str = Field(..., min_length=1, max_length=64)
+
+
+class MealIntentChatMessage(BaseModel):
+    sender: str = Field(..., min_length=1, max_length=64)
+    text: str = Field(..., min_length=1, max_length=300)
 
 
 def normalize(value: Optional[str]) -> str:
@@ -95,10 +132,32 @@ def health_check() -> dict:
 
 
 @app.get("/api/v1/menu")
-def get_menu() -> dict:
+def get_menu(
+    restaurant_name: Optional[str] = Query(default=None),
+    cuisine: Optional[str] = Query(default=None),
+) -> dict:
+    cuisine_norm = normalize(cuisine)
+    restaurant_norm = normalize(restaurant_name)
+    if restaurant_norm in ("any", "all", "all restaurants"):
+        restaurant_norm = ""
+    if cuisine_norm in ("any", "all"):
+        cuisine_norm = ""
+
+    filtered_items: list[dict] = []
+    for item in menu_items:
+        item_cuisine_norm = normalize(item.get("cuisine"))
+        item_rest_norm = normalize(item.get("restaurant_name"))
+        if restaurant_norm and item_rest_norm != restaurant_norm:
+            continue
+        if cuisine_norm and item_cuisine_norm != cuisine_norm:
+            continue
+        filtered_items.append(item)
+
     return {
-        "items": menu_items,
-        "count": len(menu_items),
+        "items": filtered_items,
+        "count": len(filtered_items),
+        "restaurants": SORTED_RESTAURANTS,
+        "cuisines": SORTED_CUISINES,
         "data_mode": "synthetic_demo",
     }
 
@@ -115,6 +174,10 @@ def get_recommendations(payload: RecommendationRequest) -> dict:
         slot_filter = ""
         slot_filter_norm = ""
 
+    restaurant_filter_norm = normalize(payload.restaurant_name)
+    if restaurant_filter_norm in ("any", "all", "all restaurants"):
+        restaurant_filter_norm = ""
+
     preferred_norm = {normalize(c) for c in payload.preferred_cuisines if normalize(c)}
     has_cuisine_pref = len(preferred_norm) > 0
 
@@ -125,6 +188,8 @@ def get_recommendations(payload: RecommendationRequest) -> dict:
         if dietary_filter and normalize(item["dietary"]) != dietary_filter:
             continue
         if slot_filter_norm and slot_filter_norm not in {normalize(s) for s in item["time_slots"]}:
+            continue
+        if restaurant_filter_norm and normalize(item.get("restaurant_name")) != restaurant_filter_norm:
             continue
 
         cuisine_matched = (normalize(item["cuisine"]) in preferred_norm) if has_cuisine_pref else True
@@ -179,15 +244,111 @@ def get_recommendations(payload: RecommendationRequest) -> dict:
     }
 
 
+def resolve_restaurant(cuisine: str, restaurant_name: Optional[str]) -> str:
+    cleaned = (restaurant_name or "").strip()
+    if cleaned and cleaned.lower() in MENU_RESTAURANT_MAP:
+        return MENU_RESTAURANT_MAP[cleaned.lower()]
+    cuisine_match = DEFAULT_RESTAURANTS.get(normalize(cuisine))
+    if cuisine_match:
+        return cuisine_match
+    if cleaned:
+        return cleaned
+    return SORTED_RESTAURANTS[0] if SORTED_RESTAURANTS else "CampusPulse Partner Kitchen"
+
+
+SLOT_ORDER = ["Breakfast", "Lunch", "Evening", "Dinner", "Late Night"]
+
+
+def infer_budget_from_band(band: Optional[str]) -> int:
+    lower = normalize(band)
+    if "under 100" in lower or "50-100" in lower:
+        return 95
+    if "100-150" in lower:
+        return 140
+    if "151-250" in lower or "150-250" in lower:
+        return 220
+    return 180
+
+
+def normalize_intent(intent: dict) -> dict:
+    location_name = (intent.get("location_name") or intent.get("campus_zone") or "Campus Area").strip()
+    cuisine = (intent.get("cuisine") or "").strip()
+    dish_raw = (intent.get("dish_name") or "").strip()
+    dish_name = dish_raw if dish_raw else None
+    restaurant_name = resolve_restaurant(cuisine, intent.get("restaurant_name"))
+    raw_distance = intent.get("distance_from_restaurant_km", 3.5)
+    distance = round(float(raw_distance), 1)
+    student_alias = (intent.get("student_alias") or "Student").strip()
+    raw_max = int(intent.get("max_members", 4))
+    max_members = max(2, min(4, raw_max))
+    raw_members = intent.get("members")
+    if isinstance(raw_members, list) and len(raw_members) > 0:
+        members = [str(m).strip() for m in raw_members if str(m).strip()]
+    else:
+        members = [student_alias]
+    raw_messages = intent.get("messages")
+    messages = raw_messages if isinstance(raw_messages, list) else []
+    raw_budget = intent.get("custom_budget")
+    if raw_budget is not None:
+        try:
+            custom_budget = max(50, min(5000, int(round(float(raw_budget)))))
+        except (TypeError, ValueError):
+            custom_budget = infer_budget_from_band(intent.get("budget_band"))
+    else:
+        custom_budget = infer_budget_from_band(intent.get("budget_band"))
+    budget_band = (intent.get("budget_band") or f"₹{custom_budget}").strip()
+    return {
+        **intent,
+        "student_alias": student_alias,
+        "location_name": location_name,
+        "campus_zone": (intent.get("campus_zone") or location_name).strip(),
+        "distance_from_restaurant_km": distance,
+        "cuisine": cuisine,
+        "dish_name": dish_name,
+        "restaurant_name": restaurant_name,
+        "custom_budget": custom_budget,
+        "budget_band": budget_band,
+        "max_members": max_members,
+        "members": members,
+        "messages": messages,
+    }
+
+
+def find_intent(intent_id: str) -> dict:
+    for idx, item in enumerate(meal_intents):
+        if item.get("id") == intent_id:
+            normalized = normalize_intent(item)
+            meal_intents[idx] = normalized
+            return normalized
+    raise HTTPException(status_code=404, detail="Meal intent not found")
+
+
 @app.post("/api/v1/meal-intents", status_code=201)
 def create_meal_intent(payload: MealIntentCreate) -> dict:
+    student_alias = payload.student_alias.strip()
+    location_name = (payload.location_name or payload.campus_zone or "Campus Area").strip()
+    cuisine = payload.cuisine.strip()
+    dish_clean = (payload.dish_name or "").strip()
+    dish_name = dish_clean if dish_clean else None
+    restaurant_name = resolve_restaurant(cuisine, payload.restaurant_name)
+    custom_budget = int(payload.custom_budget)
+    budget_band = (payload.budget_band or f"₹{custom_budget}").strip()
+
     new_intent = {
         "id": f"intent-{uuid4().hex[:8]}",
-        "student_alias": payload.student_alias.strip(),
-        "campus_zone": payload.campus_zone.strip(),
-        "cuisine": payload.cuisine.strip(),
+        "student_alias": student_alias,
+        "location_name": location_name,
+        "campus_zone": location_name,
+        "distance_from_restaurant_km": round(float(payload.distance_from_restaurant_km), 1),
+        "cuisine": cuisine,
+        "dish_name": dish_name,
+        "restaurant_name": restaurant_name,
         "time_window": payload.time_window.strip(),
-        "budget_band": payload.budget_band.strip(),
+        "custom_budget": custom_budget,
+        "budget_band": budget_band,
+        "max_members": payload.max_members,
+        "members": [student_alias],
+        "messages": [],
         "created_at": datetime.now(timezone.utc).isoformat(),
     }
     meal_intents.append(new_intent)
@@ -198,36 +359,86 @@ def create_meal_intent(payload: MealIntentCreate) -> dict:
     }
 
 
+@app.post("/api/v1/meal-intents/{intent_id}/join")
+def join_meal_intent(intent_id: str, payload: MealIntentJoin) -> dict:
+    intent = find_intent(intent_id)
+    alias = payload.student_alias.strip()
+    if not alias:
+        raise HTTPException(status_code=400, detail="student_alias cannot be empty")
+
+    existing_norm = {normalize(m) for m in intent["members"]}
+    if normalize(alias) not in existing_norm:
+        if len(intent["members"]) >= intent["max_members"]:
+            raise HTTPException(status_code=400, detail="Group is full")
+        intent["members"].append(alias)
+
+    return {
+        "intent": intent,
+        "data_mode": "synthetic_demo",
+    }
+
+
+@app.post("/api/v1/meal-intents/{intent_id}/chat")
+def post_meal_intent_chat(intent_id: str, payload: MealIntentChatMessage) -> dict:
+    intent = find_intent(intent_id)
+    sender = payload.sender.strip()
+    text = payload.text.strip()
+    if not sender or not text:
+        raise HTTPException(status_code=400, detail="Sender and message text are required")
+
+    message = {
+        "sender": sender,
+        "text": text,
+        "time": datetime.now().strftime("%H:%M"),
+    }
+    intent["messages"].append(message)
+    return {
+        "messages": intent["messages"],
+        "intent_id": intent_id,
+        "data_mode": "synthetic_demo",
+    }
+
+
 @app.get("/api/v1/meal-intents/matches")
 def get_meal_intent_matches(
+    location_search: Optional[str] = Query(default=None),
     campus_zone: Optional[str] = Query(default=None),
     cuisine: Optional[str] = Query(default=None),
     time_window: Optional[str] = Query(default=None),
 ) -> dict:
-    zone_norm = normalize(campus_zone)
+    search_norm = normalize(location_search or campus_zone)
     cuisine_norm = normalize(cuisine)
     window_norm = normalize(time_window)
 
     filtered: list[dict] = []
     grouped: dict[tuple[str, str, str], dict] = {}
+    co_order_buckets: dict[tuple[str, str], dict] = {}
+    slot_counts: dict[str, int] = {}
 
-    for intent in meal_intents:
-        if zone_norm and normalize(intent["campus_zone"]) != zone_norm:
+    for raw_intent in meal_intents:
+        intent = normalize_intent(raw_intent)
+        loc_norm = normalize(intent["location_name"])
+        zone_field_norm = normalize(intent["campus_zone"])
+        if search_norm and search_norm not in loc_norm and search_norm not in zone_field_norm:
             continue
         if cuisine_norm and normalize(intent["cuisine"]) != cuisine_norm:
             continue
-        if window_norm and normalize(intent["time_window"]) != window_norm:
+
+        slot_label = intent["time_window"]
+        slot_counts[slot_label] = slot_counts.get(slot_label, 0) + 1
+
+        if window_norm and normalize(slot_label) != window_norm:
             continue
 
         filtered.append(intent)
         key = (
-            normalize(intent["campus_zone"]),
+            loc_norm,
             normalize(intent["cuisine"]),
             normalize(intent["time_window"]),
         )
         if key not in grouped:
             grouped[key] = {
-                "campus_zone": intent["campus_zone"],
+                "campus_zone": intent["location_name"],
                 "cuisine": intent["cuisine"],
                 "time_window": intent["time_window"],
                 "interested_count": 0,
@@ -236,103 +447,96 @@ def get_meal_intent_matches(
         grouped[key]["interested_count"] += 1
         grouped[key]["student_aliases"].append(intent["student_alias"])
 
+        distance_km = intent["distance_from_restaurant_km"]
+        if distance_km <= CO_ORDER_RADIUS_KM:
+            if intent["dish_name"]:
+                bucket_key = ("dish", normalize(intent["dish_name"]))
+                match_label = intent["dish_name"]
+            else:
+                bucket_key = ("cuisine", normalize(intent["cuisine"]))
+                match_label = intent["cuisine"]
+
+            if bucket_key not in co_order_buckets:
+                co_order_buckets[bucket_key] = {
+                    "primary_intent_id": intent["id"],
+                    "match_key": match_label,
+                    "cuisine": intent["cuisine"],
+                    "time_window": intent["time_window"],
+                    "restaurant_name": intent["restaurant_name"],
+                    "max_members": intent["max_members"],
+                    "members": list(intent["members"]),
+                    "participants": [],
+                }
+            else:
+                for member_name in intent["members"]:
+                    if normalize(member_name) not in {normalize(m) for m in co_order_buckets[bucket_key]["members"]}:
+                        if len(co_order_buckets[bucket_key]["members"]) < co_order_buckets[bucket_key]["max_members"]:
+                            co_order_buckets[bucket_key]["members"].append(member_name)
+            co_order_buckets[bucket_key]["participants"].append(
+                {
+                    "student_alias": intent["student_alias"],
+                    "location_name": intent["location_name"],
+                    "distance_from_restaurant_km": distance_km,
+                }
+            )
+
     group_summary = sorted(
         grouped.values(),
         key=lambda g: (-g["interested_count"], g["campus_zone"], g["cuisine"]),
     )
 
-    return {
-        "intents": filtered,
-        "group_summary": group_summary,
-        "total_intents": len(filtered),
-        "data_mode": "synthetic_demo",
-    }
-
-
-@app.get("/api/v1/analytics/demand")
-def get_demand_analytics() -> dict:
-    slot_totals: dict[str, int] = defaultdict(int)
-    cuisine_totals: dict[str, int] = defaultdict(int)
-    daily_totals: dict[str, int] = defaultdict(int)
-
-    for row in demand_aggregates:
-        count = int(row["demand_count"])
-        slot_totals[row["time_slot"]] += count
-        cuisine_totals[row["cuisine"]] += count
-        daily_totals[row["date"]] += count
-
-    demand_by_slot = [
-        {"time_slot": slot, "demand_count": slot_totals[slot]}
-        for slot in TIME_SLOT_ORDER
-        if slot in slot_totals
-    ]
-    for slot, total in slot_totals.items():
-        if slot not in TIME_SLOT_ORDER:
-            demand_by_slot.append({"time_slot": slot, "demand_count": total})
-
-    demand_by_cuisine = sorted(
-        [{"cuisine": cuisine, "demand_count": total} for cuisine, total in cuisine_totals.items()],
-        key=lambda x: -x["demand_count"],
-    )
-
-    sorted_dates = sorted(daily_totals.keys())
-    daily_values = [daily_totals[d] for d in sorted_dates]
-    daily_trend_and_forecast: list[dict] = []
-
-    for idx, day in enumerate(sorted_dates):
-        window = daily_values[max(0, idx - 2) : idx + 1]
-        baseline = round(sum(window) / len(window), 2)
-        daily_trend_and_forecast.append(
+    co_order_matches: list[dict] = []
+    for bucket in co_order_buckets.values():
+        participants = bucket["participants"]
+        if len(participants) < 2:
+            continue
+        member_count = len(participants)
+        per_person = round(SOLO_DEMO_DELIVERY_FEE / member_count)
+        savings_per_person = SOLO_DEMO_DELIVERY_FEE - per_person
+        max_distance = round(
+            max(p["distance_from_restaurant_km"] for p in participants),
+            1,
+        )
+        co_order_matches.append(
             {
-                "date": day,
-                "actual_demand": daily_values[idx],
-                "forecast_baseline": baseline,
-                "lower_bound": round(baseline * 0.88, 2),
-                "upper_bound": round(baseline * 1.12, 2),
+                "primary_intent_id": bucket["primary_intent_id"],
+                "match_key": bucket["match_key"],
+                "cuisine": bucket["cuisine"],
+                "time_window": bucket["time_window"],
+                "restaurant_name": bucket["restaurant_name"],
+                "max_members": bucket["max_members"],
+                "members": bucket["members"],
+                "participants": participants,
+                "member_count": member_count,
+                "max_distance_km": max_distance,
+                "estimated_delivery_split": {
+                    "solo_fee": SOLO_DEMO_DELIVERY_FEE,
+                    "per_person": per_person,
+                    "savings_per_person": savings_per_person,
+                },
+                "note": "Simulated 10km radius match — no live GPS or auto-ordering",
             }
         )
 
-    split_idx = max(1, len(daily_values) - 4) if len(daily_values) > 4 else max(1, len(daily_values) // 2)
-    naive_errors: list[float] = []
-    ma3_errors: list[float] = []
-
-    for idx in range(split_idx, len(daily_values)):
-        actual = daily_values[idx]
-        naive_pred = daily_values[idx - 1]
-        prior_window = daily_values[max(0, idx - 3) : idx]
-        ma3_pred = sum(prior_window) / len(prior_window)
-        naive_errors.append(abs(actual - naive_pred))
-        ma3_errors.append(abs(actual - ma3_pred))
-
-    naive_mae = round(sum(naive_errors) / len(naive_errors), 2) if naive_errors else 0.0
-    ma3_mae = round(sum(ma3_errors) / len(ma3_errors), 2) if ma3_errors else 0.0
-    baseline_winner = (
-        "3-Day Moving Average" if ma3_mae <= naive_mae else "Naive Last Day"
+    co_order_matches.sort(
+        key=lambda m: (-m["member_count"], m["max_distance_km"], m["match_key"])
     )
 
-    top_slot = max(demand_by_slot, key=lambda x: x["demand_count"]) if demand_by_slot else None
-    top_cuisine = demand_by_cuisine[0] if demand_by_cuisine else None
-    total_cuisine_demand = sum(x["demand_count"] for x in demand_by_cuisine)
-    if top_slot and top_cuisine and total_cuisine_demand > 0:
-        share_pct = int(round((top_cuisine["demand_count"] / total_cuisine_demand) * 100))
-        actionable_insight = (
-            f"Peak window is {top_slot['time_slot']} ({top_slot['demand_count']:,} orders). "
-            f"{top_cuisine['cuisine']} leads demand (~{share_pct}% share)—consider pre-prepping top SKUs during this slot."
-        )
-    else:
-        actionable_insight = "Insufficient synthetic demand data to generate an operational insight."
+    ordered_slots = [s for s in SLOT_ORDER if s in slot_counts]
+    for s in sorted(slot_counts.keys()):
+        if s not in ordered_slots:
+            ordered_slots.append(s)
+
+    available_slot_counts = [
+        {"time_window": slot, "count": slot_counts[slot]} for slot in ordered_slots
+    ]
 
     return {
-        "demand_by_slot": demand_by_slot,
-        "demand_by_cuisine": demand_by_cuisine,
-        "daily_trend_and_forecast": daily_trend_and_forecast,
-        "source_type": "synthetic_demo",
-        "model_note": "Illustrative 3-day moving average baseline with ±12% uncertainty bounds computed on synthetic demo data (no live order history).",
-        "model_evaluation": {
-            "split_description": "Chronological (10 days history, 4 days test)",
-            "naive_last_day_mae": naive_mae,
-            "moving_avg_3d_mae": ma3_mae,
-            "baseline_winner": baseline_winner,
-        },
-        "actionable_insight": actionable_insight,
+        "intents": filtered,
+        "group_summary": group_summary,
+        "co_order_matches": co_order_matches,
+        "available_slots": ordered_slots,
+        "available_slot_counts": available_slot_counts,
+        "total_intents": len(filtered),
+        "data_mode": "synthetic_demo",
     }

@@ -2,55 +2,163 @@
   {
     "id": "intent-01",
     "student_alias": "NightOwl_24",
+    "location_name": "Hostel Block A",
     "campus_zone": "Hostel Block A",
+    "distance_from_restaurant_km": 2.4,
     "cuisine": "North Indian",
+    "dish_name": "Paneer Butter Masala Thali",
+    "restaurant_name": "Mint",
     "time_window": "Dinner",
-    "budget_band": "100-180",
-    "created_at": "2026-12-20T15:29:39.072028+00:00"
+    "budget_band": "100-150",
+    "max_members": 4,
+    "members": [
+      "NightOwl_24",
+      "ChaiRunner"
+    ],
+    "messages": [
+      {
+        "sender": "NightOwl_24",
+        "text": "Bhai paneer thali aur lassi share karein?",
+        "time": "20:14"
+      },
+      {
+        "sender": "ChaiRunner",
+        "text": "Same dish works! Let's split delivery.",
+        "time": "20:16"
+      }
+    ],
+    "created_at": "2026-12-22T07:40:24.858376+00:00",
+    "custom_budget": 150
   },
   {
     "id": "intent-02",
     "student_alias": "ChaiRunner",
-    "campus_zone": "Hostel Block A",
+    "location_name": "Sector 14 PG",
+    "campus_zone": "Sector 14 PG",
+    "distance_from_restaurant_km": 6.1,
     "cuisine": "North Indian",
+    "dish_name": "Paneer Butter Masala Thali",
+    "restaurant_name": "Mint",
     "time_window": "Dinner",
-    "budget_band": "100-180",
-    "created_at": "2026-12-20T15:40:39.072028+00:00"
+    "budget_band": "151-250",
+    "max_members": 4,
+    "members": [
+      "ChaiRunner"
+    ],
+    "messages": [
+      {
+        "sender": "ChaiRunner",
+        "text": "Ordering from Sector 14 PG, happy to club together.",
+        "time": "20:19"
+      }
+    ],
+    "created_at": "2026-12-22T07:51:24.858376+00:00",
+    "custom_budget": 220
   },
   {
     "id": "intent-03",
     "student_alias": "CodeAndNoodles",
+    "location_name": "Library Lawn",
     "campus_zone": "Library Lawn",
+    "distance_from_restaurant_km": 3.2,
     "cuisine": "Chinese",
+    "dish_name": "Veg Hakka Noodles",
+    "restaurant_name": "Momo Sa-Khang By Kailash Kitchen",
     "time_window": "Late Night",
     "budget_band": "100-150",
-    "created_at": "2026-12-20T15:46:39.072028+00:00"
+    "max_members": 3,
+    "members": [
+      "CodeAndNoodles"
+    ],
+    "messages": [
+      {
+        "sender": "CodeAndNoodles",
+        "text": "Late night noodles sprint near Library Lawn!",
+        "time": "21:05"
+      }
+    ],
+    "created_at": "2026-12-22T07:57:24.858376+00:00",
+    "custom_budget": 140
   },
   {
     "id": "intent-04",
     "student_alias": "LabSprint_09",
-    "campus_zone": "Library Lawn",
+    "location_name": "Main Gate PG",
+    "campus_zone": "Main Gate PG",
+    "distance_from_restaurant_km": 7.8,
     "cuisine": "Chinese",
+    "dish_name": "Veg Hakka Noodles",
+    "restaurant_name": "Momo Sa-Khang By Kailash Kitchen",
     "time_window": "Late Night",
-    "budget_band": "100-180",
-    "created_at": "2026-12-20T15:53:39.072028+00:00"
+    "budget_band": "100-150",
+    "max_members": 2,
+    "members": [
+      "LabSprint_09",
+      "MidnightWok"
+    ],
+    "messages": [
+      {
+        "sender": "LabSprint_09",
+        "text": "Room is full for two \u2014 confirming order soon!",
+        "time": "21:12"
+      },
+      {
+        "sender": "MidnightWok",
+        "text": "Let's split delivery equally.",
+        "time": "21:13"
+      }
+    ],
+    "created_at": "2026-12-22T08:04:24.858376+00:00",
+    "custom_budget": 150
   },
   {
     "id": "intent-05",
     "student_alias": "FilterKaapiKid",
-    "campus_zone": "Academic Block C",
+    "location_name": "Academic Block",
+    "campus_zone": "Academic Block",
+    "distance_from_restaurant_km": 1.8,
     "cuisine": "South Indian",
+    "dish_name": "Masala Dosa with Sambar",
+    "restaurant_name": "Gods Own Cafe",
     "time_window": "Breakfast",
-    "budget_band": "50-100",
-    "created_at": "2026-12-20T15:59:39.072028+00:00"
+    "budget_band": "Under 100",
+    "max_members": 3,
+    "members": [
+      "FilterKaapiKid"
+    ],
+    "messages": [
+      {
+        "sender": "FilterKaapiKid",
+        "text": "Morning dosa run before the 9 AM lecture.",
+        "time": "08:02"
+      }
+    ],
+    "created_at": "2026-12-22T08:10:24.858376+00:00",
+    "custom_budget": 95
   },
   {
     "id": "intent-06",
     "student_alias": "BiryaniScout",
-    "campus_zone": "Hostel Block B",
+    "location_name": "Outer Ring Hostel",
+    "campus_zone": "Outer Ring Hostel",
+    "distance_from_restaurant_km": 12.4,
     "cuisine": "Mughlai",
+    "dish_name": "Butter Chicken with Naan",
+    "restaurant_name": "Sharief Bhai",
     "time_window": "Dinner",
-    "budget_band": "150-250",
-    "created_at": "2026-12-20T16:05:39.072028+00:00"
+    "budget_band": "151-250",
+    "max_members": 4,
+    "members": [
+      "BiryaniScout"
+    ],
+    "messages": [
+      {
+        "sender": "BiryaniScout",
+        "text": "Too far for co-order radius, placing solo.",
+        "time": "20:30"
+      }
+    ],
+    "created_at": "2026-12-22T08:16:24.858376+00:00",
+    "custom_budget": 280
   }
 ]

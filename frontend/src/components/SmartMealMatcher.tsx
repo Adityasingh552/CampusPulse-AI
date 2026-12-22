@@ -4,18 +4,36 @@ import {
   ChevronDown,
   ChevronUp,
   Clock,
+  Minus,
+  Plus,
   RotateCcw,
   Search,
   Sparkles,
   Star,
+  Store,
   UtensilsCrossed,
 } from 'lucide-react'
-import { fetchRecommendations } from '../api'
-import type { DietaryOption, MealRecommendation } from '../types'
+import { API_BASE, fetchMenu, fetchRecommendations } from '../api'
+import type { CartItem, DietaryOption, MealRecommendation } from '../types'
+
+interface SmartMealMatcherProps {
+  cartItems: CartItem[]
+  onAddToCart: (meal: MealRecommendation) => void
+  onDecrementCart: (id: string | number) => void
+}
 
 const DIETARY_OPTIONS: DietaryOption[] = ['Any', 'Veg', 'Non-Veg']
 const TIME_SLOTS = ['Any', 'Breakfast', 'Lunch', 'Evening', 'Dinner', 'Late Night']
-const CUISINES = ['North Indian', 'South Indian', 'Chinese', 'Mughlai', 'Fast Food']
+const DEFAULT_CUISINES = [
+  'North Indian',
+  'South Indian',
+  'Chinese',
+  'Mughlai',
+  'Biryani',
+  'Fast Food',
+  'Desserts',
+  'Cafe',
+]
 
 function getMatchBadgeClasses(percent: number): string {
   if (percent >= 85) {
@@ -27,15 +45,64 @@ function getMatchBadgeClasses(percent: number): string {
   return 'bg-slate-100 text-slate-700 border-slate-200'
 }
 
-export function SmartMealMatcher() {
+export function SmartMealMatcher({
+  cartItems,
+  onAddToCart,
+  onDecrementCart,
+}: SmartMealMatcherProps) {
   const [maxBudget, setMaxBudget] = useState<number>(180)
+  const [customBudgetInput, setCustomBudgetInput] = useState<string>('180')
   const [dietary, setDietary] = useState<DietaryOption>('Any')
   const [timeSlot, setTimeSlot] = useState<string>('Any')
+  const [selectedRestaurant, setSelectedRestaurant] = useState<string>('All Restaurants')
   const [selectedCuisines, setSelectedCuisines] = useState<string[]>([])
+  const [restaurantOptions, setRestaurantOptions] = useState<string[]>([
+    'All Restaurants',
+  ])
+  const [cuisineOptions, setCuisineOptions] = useState<string[]>(DEFAULT_CUISINES)
   const [meals, setMeals] = useState<MealRecommendation[]>([])
   const [expandedIds, setExpandedIds] = useState<Record<string, boolean>>({})
   const [loading, setLoading] = useState<boolean>(true)
   const [error, setError] = useState<string | null>(null)
+
+  useEffect(() => {
+    let active = true
+    fetchMenu()
+      .then((data) => {
+        if (!active) return
+        const items = Array.isArray(data?.items) ? data.items : []
+        const rests =
+          Array.isArray(data?.restaurants) && data.restaurants.length > 0
+            ? data.restaurants
+            : Array.from(
+                new Set(
+                  items
+                    .map((item) => item.restaurant_name?.trim())
+                    .filter((name): name is string => Boolean(name)),
+                ),
+              ).sort()
+        const cuis =
+          Array.isArray(data?.cuisines) && data.cuisines.length > 0
+            ? data.cuisines
+            : Array.from(
+                new Set(
+                  items
+                    .map((item) => item.cuisine?.trim())
+                    .filter((name): name is string => Boolean(name)),
+                ),
+              ).sort()
+        if (rests.length > 0) {
+          setRestaurantOptions(['All Restaurants', ...rests])
+        }
+        if (cuis.length > 0) {
+          setCuisineOptions(cuis)
+        }
+      })
+      .catch(() => {})
+    return () => {
+      active = false
+    }
+  }, [])
 
   const loadRecommendations = useCallback(async () => {
     setLoading(true)
@@ -48,16 +115,23 @@ export function SmartMealMatcher() {
         preferred_cuisines: selectedCuisines,
         dietary: dietaryPayload,
         time_slot: timeSlot === 'Any' ? null : timeSlot,
+        restaurant_name:
+          selectedRestaurant === 'All Restaurants' ? null : selectedRestaurant,
       })
-      setMeals(data.recommendations)
+      const list = Array.isArray(data?.recommendations)
+        ? data.recommendations
+        : Array.isArray(data)
+          ? (data as unknown as MealRecommendation[])
+          : []
+      setMeals(list)
     } catch {
       setError(
-        'Could not reach the CampusPulse API at http://127.0.0.1:8000. Make sure the FastAPI server is running.',
+        `Could not reach the CampusPulse API at ${API_BASE}. Make sure the FastAPI server is running.`,
       )
     } finally {
       setLoading(false)
     }
-  }, [maxBudget, dietary, timeSlot, selectedCuisines])
+  }, [maxBudget, dietary, timeSlot, selectedRestaurant, selectedCuisines])
 
   useEffect(() => {
     const timer = window.setTimeout(() => {
@@ -74,14 +148,43 @@ export function SmartMealMatcher() {
     )
   }
 
-  function toggleBreakdown(id: string) {
-    setExpandedIds((prev) => ({ ...prev, [id]: !prev[id] }))
+  function toggleBreakdown(id: string | number) {
+    const key = String(id)
+    setExpandedIds((prev) => ({ ...prev, [key]: !prev[key] }))
+  }
+
+  function handleSliderChange(value: number) {
+    setMaxBudget(value)
+    setCustomBudgetInput(String(value))
+  }
+
+  function handleCustomBudgetChange(raw: string) {
+    setCustomBudgetInput(raw)
+    if (raw.trim() === '') return
+    const parsed = Number(raw)
+    if (!Number.isFinite(parsed) || parsed < 1) return
+    const nextValue = Math.min(5000, Math.round(parsed))
+    setMaxBudget(nextValue)
+    if (parsed > 5000) {
+      setCustomBudgetInput('5000')
+    }
+  }
+
+  function handleCustomBudgetBlur() {
+    const parsed = Number(customBudgetInput)
+    if (customBudgetInput.trim() === '' || !Number.isFinite(parsed) || parsed < 1) {
+      setCustomBudgetInput(String(maxBudget))
+      return
+    }
+    setCustomBudgetInput(String(Math.min(5000, Math.round(parsed))))
   }
 
   function handleReset() {
     setMaxBudget(180)
+    setCustomBudgetInput('180')
     setDietary('Any')
     setTimeSlot('Any')
+    setSelectedRestaurant('All Restaurants')
     setSelectedCuisines([])
   }
 
@@ -104,7 +207,7 @@ export function SmartMealMatcher() {
       <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
         <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
           <div className="space-y-2">
-            <div className="flex items-center justify-between">
+            <div className="flex items-center justify-between gap-2">
               <label
                 htmlFor="max-budget"
                 className="text-xs font-semibold uppercase tracking-wide text-slate-500"
@@ -113,6 +216,7 @@ export function SmartMealMatcher() {
               </label>
               <span className="rounded-md bg-orange-50 px-2 py-0.5 text-sm font-bold text-orange-600">
                 ₹{maxBudget}
+                {maxBudget > 300 ? ' (Custom)' : ''}
               </span>
             </div>
             <input
@@ -121,14 +225,34 @@ export function SmartMealMatcher() {
               min={50}
               max={300}
               step={5}
-              value={maxBudget}
-              onChange={(event) => setMaxBudget(Number(event.target.value))}
+              value={Math.min(300, Math.max(50, maxBudget))}
+              onChange={(event) => handleSliderChange(Number(event.target.value))}
               className="budget-slider h-2 w-full cursor-pointer rounded-lg bg-slate-200"
             />
             <div className="flex justify-between text-[11px] font-medium text-slate-400">
               <span>₹50</span>
               <span>₹175</span>
               <span>₹300</span>
+            </div>
+            <div className="flex items-center justify-between gap-2 pt-1">
+              <label
+                htmlFor="custom-budget"
+                className="shrink-0 text-xs font-medium text-slate-600"
+              >
+                Custom budget (₹)
+              </label>
+              <input
+                id="custom-budget"
+                type="number"
+                min={1}
+                max={5000}
+                step={1}
+                placeholder="e.g. 500"
+                value={customBudgetInput}
+                onChange={(event) => handleCustomBudgetChange(event.target.value)}
+                onBlur={handleCustomBudgetBlur}
+                className="w-28 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-right text-xs font-semibold text-slate-800 outline-none transition placeholder:font-normal placeholder:text-slate-400 focus:border-orange-400 focus:bg-white focus:ring-2 focus:ring-orange-100"
+              />
             </div>
           </div>
 
@@ -179,33 +303,56 @@ export function SmartMealMatcher() {
           </div>
         </div>
 
-        <div className="mt-5 flex flex-col gap-4 border-t border-slate-100 pt-4 sm:flex-row sm:items-center sm:justify-between">
-          <div className="space-y-2">
-            <span className="block text-xs font-semibold uppercase tracking-wide text-slate-500">
-              Preferred Cuisines
-            </span>
-            <div className="flex flex-wrap gap-2">
-              {CUISINES.map((cuisine) => {
-                const active = selectedCuisines.includes(cuisine)
-                return (
-                  <button
-                    key={cuisine}
-                    type="button"
-                    onClick={() => toggleCuisine(cuisine)}
-                    className={`rounded-full border px-3 py-1.5 text-xs font-semibold transition-all ${
-                      active
-                        ? 'border-orange-500 bg-orange-500 text-white shadow-sm'
-                        : 'border-slate-200 bg-slate-50 text-slate-700 hover:border-orange-300 hover:bg-orange-50 hover:text-orange-700'
-                    }`}
-                  >
-                    {cuisine}
-                  </button>
-                )
-              })}
+        <div className="mt-5 flex flex-col gap-4 border-t border-slate-100 pt-4 lg:flex-row lg:items-end lg:justify-between">
+          <div className="grid flex-1 grid-cols-1 gap-4 lg:grid-cols-12">
+            <div className="space-y-2 lg:col-span-4">
+              <label
+                htmlFor="restaurant-filter"
+                className="block text-xs font-semibold uppercase tracking-wide text-slate-500"
+              >
+                Restaurant
+              </label>
+              <select
+                id="restaurant-filter"
+                value={selectedRestaurant}
+                onChange={(event) => setSelectedRestaurant(event.target.value)}
+                className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-sm font-medium text-slate-800 outline-none transition focus:border-orange-400 focus:bg-white focus:ring-2 focus:ring-orange-100"
+              >
+                {restaurantOptions.map((restaurant) => (
+                  <option key={restaurant} value={restaurant}>
+                    {restaurant}
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            <div className="space-y-2 lg:col-span-8">
+              <span className="block text-xs font-semibold uppercase tracking-wide text-slate-500">
+                Preferred Cuisines
+              </span>
+              <div className="flex flex-wrap gap-2">
+                {cuisineOptions.map((cuisine) => {
+                  const active = selectedCuisines.includes(cuisine)
+                  return (
+                    <button
+                      key={cuisine}
+                      type="button"
+                      onClick={() => toggleCuisine(cuisine)}
+                      className={`rounded-full border px-3 py-1.5 text-xs font-semibold transition-all ${
+                        active
+                          ? 'border-orange-500 bg-orange-500 text-white shadow-sm'
+                          : 'border-slate-200 bg-slate-50 text-slate-700 hover:border-orange-300 hover:bg-orange-50 hover:text-orange-700'
+                      }`}
+                    >
+                      {cuisine}
+                    </button>
+                  )
+                })}
+              </div>
             </div>
           </div>
 
-          <div className="flex shrink-0 items-center gap-2 self-start sm:self-end">
+          <div className="flex shrink-0 items-center gap-2 self-start lg:self-end">
             <button
               type="button"
               onClick={handleReset}
@@ -287,6 +434,8 @@ export function SmartMealMatcher() {
         <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
           {meals.map((meal) => {
             const isVeg = meal.dietary === 'veg'
+            const cartQty =
+              cartItems.find((item) => item.id === meal.id)?.quantity ?? 0
             return (
               <article
                 key={meal.id}
@@ -327,18 +476,63 @@ export function SmartMealMatcher() {
                     {meal.name}
                   </h3>
 
-                  <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm">
-                    <span className="text-lg font-extrabold text-slate-900">
-                      ₹{meal.price}
+                  <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
+                    <span className="inline-flex items-center gap-1 rounded-md border border-orange-200 bg-orange-50 px-2 py-0.5 text-[11px] font-semibold text-orange-700">
+                      <Store className="h-3 w-3" />
+                      {meal.restaurant_name}
                     </span>
-                    <span className="inline-flex items-center gap-1 text-xs font-medium text-slate-500">
-                      <Clock className="h-3.5 w-3.5 text-orange-500" />
-                      {meal.prep_time} min
+                    <span className="rounded-md border border-slate-200 bg-slate-50 px-2 py-0.5 text-[11px] font-medium text-slate-600">
+                      {meal.category}
                     </span>
-                    <span className="inline-flex items-center gap-1 text-xs font-semibold text-amber-700">
-                      <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
-                      {meal.rating.toFixed(1)}
-                    </span>
+                  </div>
+
+                  <div className="mt-3 flex items-center justify-between gap-2">
+                    <div className="flex flex-wrap items-center gap-x-3.5 gap-y-1 text-sm">
+                      <span className="text-lg font-extrabold text-slate-900">
+                        ₹{meal.price}
+                      </span>
+                      <span className="inline-flex items-center gap-1 text-xs font-medium text-slate-500">
+                        <Clock className="h-3.5 w-3.5 text-orange-500" />
+                        {meal.prep_time} min
+                      </span>
+                      <span className="inline-flex items-center gap-1 text-xs font-semibold text-amber-700">
+                        <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
+                        {meal.rating.toFixed(1)}
+                      </span>
+                    </div>
+
+                    {cartQty === 0 ? (
+                      <button
+                        type="button"
+                        onClick={() => onAddToCart(meal)}
+                        className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-orange-300 bg-orange-50 px-3.5 py-1.5 text-xs font-extrabold tracking-wide text-orange-600 shadow-sm transition hover:border-orange-500 hover:bg-orange-500 hover:text-white active:scale-95"
+                      >
+                        <Plus className="h-3.5 w-3.5" />
+                        ADD
+                      </button>
+                    ) : (
+                      <div className="inline-flex shrink-0 items-center overflow-hidden rounded-lg border border-emerald-600 bg-emerald-600 text-white shadow-sm">
+                        <button
+                          type="button"
+                          aria-label={`Decrease quantity of ${meal.name}`}
+                          onClick={() => onDecrementCart(meal.id)}
+                          className="px-2.5 py-1.5 transition hover:bg-emerald-700"
+                        >
+                          <Minus className="h-3.5 w-3.5" />
+                        </button>
+                        <span className="min-w-[1.8rem] text-center text-xs font-bold">
+                          {cartQty}
+                        </span>
+                        <button
+                          type="button"
+                          aria-label={`Increase quantity of ${meal.name}`}
+                          onClick={() => onAddToCart(meal)}
+                          className="px-2.5 py-1.5 transition hover:bg-emerald-700"
+                        >
+                          <Plus className="h-3.5 w-3.5" />
+                        </button>
+                      </div>
+                    )}
                   </div>
 
                   <div className="mt-3 flex flex-wrap gap-1.5">
@@ -367,14 +561,14 @@ export function SmartMealMatcher() {
                     className="flex w-full items-center justify-between rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-700 transition hover:border-orange-200 hover:bg-orange-50/60 hover:text-orange-700"
                   >
                     <span>Why this rank?</span>
-                    {expandedIds[meal.id] ? (
+                    {expandedIds[String(meal.id)] ? (
                       <ChevronUp className="h-3.5 w-3.5" />
                     ) : (
                       <ChevronDown className="h-3.5 w-3.5" />
                     )}
                   </button>
 
-                  {expandedIds[meal.id] && meal.score_breakdown && (
+                  {expandedIds[String(meal.id)] && meal.score_breakdown && (
                     <div className="space-y-2 rounded-xl border border-slate-200 bg-white p-3">
                       {[
                         {
