@@ -133,6 +133,11 @@ def get_recommendations(payload: RecommendationRequest) -> dict:
         dietary_score = 1.0
         popularity = float(item["popularity"])
 
+        cuisine_weighted = round(0.40 * cuisine_score * 100, 1)
+        budget_weighted = round(0.25 * budget_fit * 100, 1)
+        dietary_weighted = round(0.20 * dietary_score * 100, 1)
+        popularity_weighted = round(0.15 * popularity * 100, 1)
+
         score = (
             0.40 * cuisine_score
             + 0.25 * budget_fit
@@ -157,6 +162,12 @@ def get_recommendations(payload: RecommendationRequest) -> dict:
                 "match_score": match_score,
                 "match_percent": match_percent,
                 "explanation": explanation,
+                "score_breakdown": {
+                    "cuisine_score": cuisine_weighted,
+                    "budget_score": budget_weighted,
+                    "dietary_score": dietary_weighted,
+                    "popularity_score": popularity_weighted,
+                },
             }
         )
 
@@ -281,9 +292,47 @@ def get_demand_analytics() -> dict:
             }
         )
 
+    split_idx = max(1, len(daily_values) - 4) if len(daily_values) > 4 else max(1, len(daily_values) // 2)
+    naive_errors: list[float] = []
+    ma3_errors: list[float] = []
+
+    for idx in range(split_idx, len(daily_values)):
+        actual = daily_values[idx]
+        naive_pred = daily_values[idx - 1]
+        prior_window = daily_values[max(0, idx - 3) : idx]
+        ma3_pred = sum(prior_window) / len(prior_window)
+        naive_errors.append(abs(actual - naive_pred))
+        ma3_errors.append(abs(actual - ma3_pred))
+
+    naive_mae = round(sum(naive_errors) / len(naive_errors), 2) if naive_errors else 0.0
+    ma3_mae = round(sum(ma3_errors) / len(ma3_errors), 2) if ma3_errors else 0.0
+    baseline_winner = (
+        "3-Day Moving Average" if ma3_mae <= naive_mae else "Naive Last Day"
+    )
+
+    top_slot = max(demand_by_slot, key=lambda x: x["demand_count"]) if demand_by_slot else None
+    top_cuisine = demand_by_cuisine[0] if demand_by_cuisine else None
+    total_cuisine_demand = sum(x["demand_count"] for x in demand_by_cuisine)
+    if top_slot and top_cuisine and total_cuisine_demand > 0:
+        share_pct = int(round((top_cuisine["demand_count"] / total_cuisine_demand) * 100))
+        actionable_insight = (
+            f"Peak window is {top_slot['time_slot']} ({top_slot['demand_count']:,} orders). "
+            f"{top_cuisine['cuisine']} leads demand (~{share_pct}% share)—consider pre-prepping top SKUs during this slot."
+        )
+    else:
+        actionable_insight = "Insufficient synthetic demand data to generate an operational insight."
+
     return {
         "demand_by_slot": demand_by_slot,
         "demand_by_cuisine": demand_by_cuisine,
         "daily_trend_and_forecast": daily_trend_and_forecast,
         "source_type": "synthetic_demo",
+        "model_note": "Illustrative 3-day moving average baseline with ±12% uncertainty bounds computed on synthetic demo data (no live order history).",
+        "model_evaluation": {
+            "split_description": "Chronological (10 days history, 4 days test)",
+            "naive_last_day_mae": naive_mae,
+            "moving_avg_3d_mae": ma3_mae,
+            "baseline_winner": baseline_winner,
+        },
+        "actionable_insight": actionable_insight,
     }

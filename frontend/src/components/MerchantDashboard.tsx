@@ -1,10 +1,13 @@
 import { useCallback, useEffect, useState } from 'react'
 import {
   AlertCircle,
+  Award,
   BarChart3,
   Clock,
   Info,
+  Lightbulb,
   RefreshCw,
+  ShieldCheck,
   TrendingUp,
   Utensils,
 } from 'lucide-react'
@@ -163,6 +166,20 @@ export function MerchantDashboard() {
 
       {!loading && !error && data && (
         <>
+          <div className="flex items-start gap-3 rounded-2xl border border-amber-300 bg-gradient-to-r from-orange-50 via-amber-50 to-white p-4 shadow-sm">
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-orange-500 to-amber-500 text-white shadow-sm">
+              <Lightbulb className="h-5 w-5" />
+            </div>
+            <div>
+              <p className="text-xs font-bold uppercase tracking-wide text-orange-700">
+                Actionable Insight
+              </p>
+              <p className="mt-0.5 text-sm font-medium text-slate-800">
+                {data.actionable_insight}
+              </p>
+            </div>
+          </div>
+
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
               <div className="flex items-center justify-between text-xs font-semibold uppercase tracking-wide text-slate-500">
@@ -407,6 +424,66 @@ export function MerchantDashboard() {
               <div>
                 <span className="font-bold">Illustrative Baseline: </span>
                 <span>{data.model_note ?? DEFAULT_MODEL_NOTE}</span>
+              </div>
+            </div>
+          </section>
+
+          <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+              <div className="flex items-center gap-2.5">
+                <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-slate-100 text-slate-700">
+                  <ShieldCheck className="h-4 w-4" />
+                </div>
+                <div>
+                  <h3 className="text-base font-bold text-slate-900">
+                    Model Card &amp; Evaluation
+                  </h3>
+                  <p className="text-xs text-slate-500">
+                    {data.model_evaluation.split_description}
+                  </p>
+                </div>
+              </div>
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700">
+                <Award className="h-3.5 w-3.5" />
+                Winner: {data.model_evaluation.baseline_winner}
+              </span>
+            </div>
+
+            <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="rounded-xl border border-slate-100 bg-slate-50 p-3.5">
+                <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">
+                  Data Source
+                </p>
+                <p className="mt-1 text-sm font-bold text-slate-900">
+                  {data.source_type}
+                </p>
+              </div>
+
+              <div className="rounded-xl border border-slate-100 bg-slate-50 p-3.5">
+                <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">
+                  Evaluation Split
+                </p>
+                <p className="mt-1 text-sm font-bold text-slate-900">
+                  {data.model_evaluation.split_description}
+                </p>
+              </div>
+
+              <div className="rounded-xl border border-slate-100 bg-slate-50 p-3.5">
+                <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">
+                  Naive Last-Day MAE
+                </p>
+                <p className="mt-1 text-lg font-extrabold text-slate-900">
+                  {data.model_evaluation.naive_last_day_mae.toFixed(2)}
+                </p>
+              </div>
+
+              <div className="rounded-xl border border-slate-100 bg-slate-50 p-3.5">
+                <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">
+                  3-Day Moving Avg MAE
+                </p>
+                <p className="mt-1 text-lg font-extrabold text-orange-600">
+                  {data.model_evaluation.moving_avg_3d_mae.toFixed(2)}
+                </p>
               </div>
             </div>
           </section>

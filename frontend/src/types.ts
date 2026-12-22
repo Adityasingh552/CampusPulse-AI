@@ -9,6 +9,13 @@ export interface RecommendationPayload {
   time_slot: string | null
 }
 
+export interface ScoreBreakdown {
+  cuisine_score: number
+  budget_score: number
+  dietary_score: number
+  popularity_score: number
+}
+
 export interface MealRecommendation {
   id: string
   name: string
@@ -23,6 +30,7 @@ export interface MealRecommendation {
   match_score: number
   match_percent: number
   explanation: string
+  score_breakdown: ScoreBreakdown
 }
 
 export interface RecommendationsResponse {
@@ -82,10 +90,19 @@ export interface DailyTrendPoint {
   upper_bound: number
 }
 
+export interface ModelEvaluation {
+  split_description: string
+  naive_last_day_mae: number
+  moving_avg_3d_mae: number
+  baseline_winner: string
+}
+
 export interface DemandAnalyticsResponse {
   demand_by_slot: DemandBySlotItem[]
   demand_by_cuisine: DemandByCuisineItem[]
   daily_trend_and_forecast: DailyTrendPoint[]
   source_type: string
   model_note?: string
+  model_evaluation: ModelEvaluation
+  actionable_insight: string
 }

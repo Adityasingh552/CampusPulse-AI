@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useState } from 'react'
 import {
   AlertCircle,
+  ChevronDown,
+  ChevronUp,
   Clock,
   RotateCcw,
   Search,
@@ -31,6 +33,7 @@ export function SmartMealMatcher() {
   const [timeSlot, setTimeSlot] = useState<string>('Any')
   const [selectedCuisines, setSelectedCuisines] = useState<string[]>([])
   const [meals, setMeals] = useState<MealRecommendation[]>([])
+  const [expandedIds, setExpandedIds] = useState<Record<string, boolean>>({})
   const [loading, setLoading] = useState<boolean>(true)
   const [error, setError] = useState<string | null>(null)
 
@@ -69,6 +72,10 @@ export function SmartMealMatcher() {
         ? prev.filter((item) => item !== cuisine)
         : [...prev, cuisine],
     )
+  }
+
+  function toggleBreakdown(id: string) {
+    setExpandedIds((prev) => ({ ...prev, [id]: !prev[id] }))
   }
 
   function handleReset() {
@@ -346,11 +353,78 @@ export function SmartMealMatcher() {
                   </div>
                 </div>
 
-                <div className="mt-4 rounded-xl border border-amber-100 bg-amber-50/70 p-3 text-xs leading-relaxed text-slate-700">
-                  <div className="flex items-start gap-2">
-                    <Sparkles className="mt-0.5 h-3.5 w-3.5 shrink-0 text-orange-500" />
-                    <p>{meal.explanation}</p>
+                <div className="mt-4 space-y-2.5">
+                  <div className="rounded-xl border border-amber-100 bg-amber-50/70 p-3 text-xs leading-relaxed text-slate-700">
+                    <div className="flex items-start gap-2">
+                      <Sparkles className="mt-0.5 h-3.5 w-3.5 shrink-0 text-orange-500" />
+                      <p>{meal.explanation}</p>
+                    </div>
                   </div>
+
+                  <button
+                    type="button"
+                    onClick={() => toggleBreakdown(meal.id)}
+                    className="flex w-full items-center justify-between rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-700 transition hover:border-orange-200 hover:bg-orange-50/60 hover:text-orange-700"
+                  >
+                    <span>Why this rank?</span>
+                    {expandedIds[meal.id] ? (
+                      <ChevronUp className="h-3.5 w-3.5" />
+                    ) : (
+                      <ChevronDown className="h-3.5 w-3.5" />
+                    )}
+                  </button>
+
+                  {expandedIds[meal.id] && meal.score_breakdown && (
+                    <div className="space-y-2 rounded-xl border border-slate-200 bg-white p-3">
+                      {[
+                        {
+                          label: 'Cuisine (40%)',
+                          value: meal.score_breakdown.cuisine_score,
+                          max: 40,
+                          color: 'bg-orange-500',
+                        },
+                        {
+                          label: 'Budget Fit (25%)',
+                          value: meal.score_breakdown.budget_score,
+                          max: 25,
+                          color: 'bg-amber-500',
+                        },
+                        {
+                          label: 'Dietary (20%)',
+                          value: meal.score_breakdown.dietary_score,
+                          max: 20,
+                          color: 'bg-emerald-500',
+                        },
+                        {
+                          label: 'Popularity (15%)',
+                          value: meal.score_breakdown.popularity_score,
+                          max: 15,
+                          color: 'bg-sky-500',
+                        },
+                      ].map((part) => {
+                        const fillPct = Math.max(
+                          0,
+                          Math.min(100, (part.value / part.max) * 100),
+                        )
+                        return (
+                          <div key={part.label} className="space-y-1">
+                            <div className="flex items-center justify-between text-[11px] font-medium text-slate-600">
+                              <span>{part.label}</span>
+                              <span className="font-semibold text-slate-800">
+                                {part.value.toFixed(1)} / {part.max}
+                              </span>
+                            </div>
+                            <div className="h-1.5 w-full overflow-hidden rounded-full bg-slate-100">
+                              <div
+                                className={`h-full rounded-full transition-all ${part.color}`}
+                                style={{ width: `${fillPct}%` }}
+                              />
+                            </div>
+                          </div>
+                        )
+                      })}
+                    </div>
+                  )}
                 </div>
               </article>
             )
